@@ -17,10 +17,10 @@ Moja prywatna, stale aktualizowana lista ulubionych aplikacji, stron WWW, narzę
 
 ## Legenda
 
-- `Open Source` — otwarty kod źródłowy
-- `Darmowe` — bezpłatne
-- `Freemium` — wersja darmowa + płatne funkcje
-- `Płatne` — jednorazowy zakup lub subskrypcja
+- `Open Source`: otwarty kod źródłowy
+- `Darmowe`: bezpłatne
+- `Freemium`: wersja darmowa + płatne funkcje
+- `Płatne`: jednorazowy zakup lub subskrypcja
 
 ---
 
@@ -29,7 +29,7 @@ Moja prywatna, stale aktualizowana lista ulubionych aplikacji, stron WWW, narzę
 Aplikacje, z których korzystam na więcej niż jednym systemie.
 
 <!-- Przykład wpisu:
-- **[Nazwa aplikacji](https://example.com)** — Krótki opis, do czego służy. `Darmowe` `Open Source`
+- **[Nazwa aplikacji](https://example.com)**: krótki opis, do czego służy. `Darmowe` `Open Source`
 -->
 
 - *(wkrótce)*
@@ -37,7 +37,7 @@ Aplikacje, z których korzystam na więcej niż jednym systemie.
 ## macOS
 
 <!-- Przykład wpisu:
-- **[Nazwa aplikacji](https://example.com)** — Krótki opis, do czego służy. `Freemium`
+- **[Nazwa aplikacji](https://example.com)**: krótki opis, do czego służy. `Freemium`
 -->
 
 - *(wkrótce)*
@@ -45,7 +45,7 @@ Aplikacje, z których korzystam na więcej niż jednym systemie.
 ## Windows
 
 <!-- Przykład wpisu:
-- **[Nazwa aplikacji](https://example.com)** — Krótki opis, do czego służy. `Darmowe`
+- **[Nazwa aplikacji](https://example.com)**: krótki opis, do czego służy. `Darmowe`
 -->
 
 - *(wkrótce)*
@@ -53,7 +53,7 @@ Aplikacje, z których korzystam na więcej niż jednym systemie.
 ## iOS
 
 <!-- Przykład wpisu:
-- **[Nazwa aplikacji](https://example.com)** — Krótki opis, do czego służy. `Płatne`
+- **[Nazwa aplikacji](https://example.com)**: krótki opis, do czego służy. `Płatne`
 -->
 
 - *(wkrótce)*
@@ -61,7 +61,7 @@ Aplikacje, z których korzystam na więcej niż jednym systemie.
 ## Android
 
 <!-- Przykład wpisu:
-- **[Nazwa aplikacji](https://example.com)** — Krótki opis, do czego służy. `Darmowe` `Open Source`
+- **[Nazwa aplikacji](https://example.com)**: krótki opis, do czego służy. `Darmowe` `Open Source`
 -->
 
 - *(wkrótce)*
@@ -69,23 +69,19 @@ Aplikacje, z których korzystam na więcej niż jednym systemie.
 ## Strony WWW i aplikacje webowe
 
 <!-- Przykład wpisu:
-- **[Nazwa strony](https://example.com)** — Krótki opis, do czego służy. `Darmowe`
+- **[Nazwa strony](https://example.com)**: krótki opis, do czego służy. `Darmowe`
 -->
 
 - *(wkrótce)*
 
 ## AI i skille
 
-Narzędzia AI, prompty, skille i rozszerzenia.
-
-<!-- Przykład wpisu:
-- **[Nazwa narzędzia / skilla](https://example.com)** — Krótki opis, w czym pomaga. `Open Source`
--->
-
-- *(wkrótce)*
+- **[T3 Code](https://github.com/pingdotgg/t3code)**: aplikacja desktopowa, webowa i mobilna do uruchamiania i zarządzania agentami kodującymi (np. Claude Code, Codex) z jednego miejsca, z obsługą osobnych worktree Gita dla każdego wątku. `Darmowe` `Open Source`
+- **[miodkuj](https://github.com/bartekpucek/miodkuj)**: skill AI do poprawiania polskich tekstów. Usuwa sztuczny, chatowy styl, kalki z angielskiego i urzędniczy żargon, zostawiając fakty i sens bez zmian. `Darmowe` `Open Source`
+- **[humanizer](https://github.com/blader/humanizer)**: skill AI do wyłapywania i usuwania typowych nawyków modeli językowych (powtarzalnych kontrastów, nadmiaru pauz, pustych podsumowań), oparty na przewodniku Wikipedii "Signs of AI writing". `Darmowe` `Open Source`
 
 ---
 
 ## Licencja
 
-Ten projekt jest udostępniany na licencji [CC0 1.0 Universal](LICENSE) — możesz swobodnie kopiować, modyfikować i wykorzystywać zawartość tej listy w dowolnym celu.
+Ten projekt jest udostępniany na licencji [CC0 1.0 Universal](LICENSE). Możesz swobodnie kopiować, modyfikować i wykorzystywać zawartość tej listy w dowolnym celu.
