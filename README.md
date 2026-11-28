@@ -41,14 +41,11 @@ Aplikacje, z których korzystam na więcej niż jednym systemie.
 
 - **[Homebrew](https://brew.sh/)**: menedżer pakietów dla macOS (i Linuksa). Pozwala instalować i aktualizować narzędzia wiersza poleceń oraz zwykłe aplikacje z terminala jednym poleceniem. `🆓 Darmowe` `🔓 Open Source`
 - **[CaskHub](https://github.com/alielsokary/CaskHub)**: graficzna nakładka w stylu App Store na Homebrew Casks. Pozwala przeglądać, instalować, aktualizować i usuwać aplikacje z Homebrew bez używania terminala oraz eksportować listę programów do pliku Brewfile. `🆓 Darmowe` `🔓 Open Source`
+- **[Itsycal](https://www.mowglii.com/itsycal/)**: mały kalendarz w pasku menu macOS. Pokazuje datę i nadchodzące wydarzenia z systemowego Kalendarza oraz pozwala szybko dodawać nowe wpisy bez otwierania pełnej aplikacji. `🆓 Darmowe` `🔓 Open Source`
 
 ## 🪟 Windows
 
-<!-- Przykład wpisu:
-- **[Nazwa aplikacji](https://example.com)**: krótki opis, do czego służy. `🆓 Darmowe`
--->
-
-- *(wkrótce)*
+- **[Notepad++](https://notepad-plus-plus.org/)**: lekki, szybki edytor tekstu i kodu źródłowego z obsługą zakładek, podświetlaniem składni wielu języków oraz wyszukiwaniem i zamianą tekstu (także z wyrażeniami regularnymi). `🆓 Darmowe` `🔓 Open Source`
 
 ## 📱 iOS
 
