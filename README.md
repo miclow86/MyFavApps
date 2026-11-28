@@ -30,22 +30,36 @@
 
 ## 🧠 AI
 
-- **[T3 Code](https://github.com/pingdotgg/t3code)**: aplikacja desktopowa, webowa i mobilna do uruchamiania i zarządzania agentami kodującymi (np. Claude Code, Codex) z jednego miejsca, z obsługą osobnych worktree Gita dla każdego wątku. `🍎 macOS` `🪟 Windows` `🐧 Linux` `📱 iOS` `🤖 Android` `🌐 Web` `🆓 Darmowe` `🔓 Open Source`
-- **[miodkuj](https://github.com/bartekpucek/miodkuj)**: skill AI do poprawiania polskich tekstów. Usuwa sztuczny, chatowy styl, kalki z angielskiego i urzędniczy żargon, zostawiając fakty i sens bez zmian. `🆓 Darmowe` `🔓 Open Source`
-- **[humanizer](https://github.com/blader/humanizer)**: skill AI do wyłapywania i usuwania typowych nawyków modeli językowych (powtarzalnych kontrastów, nadmiaru pauz, pustych podsumowań), oparty na przewodniku Wikipedii "Signs of AI writing". `🆓 Darmowe` `🔓 Open Source`
+- **[T3 Code](https://github.com/pingdotgg/t3code)**<br>
+  <sub>Panel do zarządzania agentami kodującymi (np. Claude Code, Codex) z obsługą osobnych worktree Gita.</sub><br>
+  <sub>`🍎 macOS` `🪟 Windows` `🐧 Linux` `📱 iOS` `🤖 Android` `🌐 Web` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[miodkuj](https://github.com/bartekpucek/miodkuj)**<br>
+  <sub>Skill AI do redagowania polskich tekstów. Usuwa chatowy styl, kalki i żargon bez zmiany sensu.</sub><br>
+  <sub>`🆓 Darmowe` `🔓 Open Source`</sub>
+- **[humanizer](https://github.com/blader/humanizer)**<br>
+  <sub>Skill AI do usuwania typowych nawyków modeli językowych, oparty na przewodniku Wikipedii "Signs of AI writing".</sub><br>
+  <sub>`🆓 Darmowe` `🔓 Open Source`</sub>
 
 ## 📝 Edytory tekstu i kodu
 
-- **[Notepad++](https://notepad-plus-plus.org/)**: lekki, szybki edytor tekstu i kodu źródłowego z obsługą zakładek, podświetlaniem składni wielu języków oraz wyszukiwaniem i zamianą tekstu (także z wyrażeniami regularnymi). `🪟 Windows` `🆓 Darmowe` `🔓 Open Source`
+- **[Notepad++](https://notepad-plus-plus.org/)**<br>
+  <sub>Lekki edytor tekstu i kodu z zakładkami, podświetlaniem składni i obsługą wyrażeń regularnych.</sub><br>
+  <sub>`🪟 Windows` `🆓 Darmowe` `🔓 Open Source`</sub>
 
 ## 📅 Produktywność i organizacja
 
-- **[Itsycal](https://www.mowglii.com/itsycal/)**: mały kalendarz w pasku menu macOS. Pokazuje datę i nadchodzące wydarzenia z systemowego Kalendarza oraz pozwala szybko dodawać nowe wpisy bez otwierania pełnej aplikacji. `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`
+- **[Itsycal](https://www.mowglii.com/itsycal/)**<br>
+  <sub>Mały kalendarz w pasku menu macOS, zsynchronizowany z systemowym Kalendarzem.</sub><br>
+  <sub>`🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
 
 ## 🛠️ Narzędzia systemowe i pakiety
 
-- **[Homebrew](https://brew.sh/)**: menedżer pakietów dla macOS i Linuksa. Pozwala instalować i aktualizować narzędzia wiersza poleceń oraz zwykłe aplikacje z terminala jednym poleceniem. `🍎 macOS` `🐧 Linux` `🆓 Darmowe` `🔓 Open Source`
-- **[CaskHub](https://github.com/alielsokary/CaskHub)**: graficzna nakładka w stylu App Store na Homebrew Casks. Pozwala przeglądać, instalować, aktualizować i usuwać aplikacje z Homebrew bez używania terminala oraz eksportować listę programów do pliku Brewfile. `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`
+- **[Homebrew](https://brew.sh/)**<br>
+  <sub>Menedżer pakietów do instalowania i aktualizacji programów z terminala.</sub><br>
+  <sub>`🍎 macOS` `🐧 Linux` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[CaskHub](https://github.com/alielsokary/CaskHub)**<br>
+  <sub>Graficzna nakładka w stylu App Store na Homebrew Casks z obsługą Brewfile.</sub><br>
+  <sub>`🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
 
 ---
 
