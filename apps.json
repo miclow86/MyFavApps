@@ -1,0 +1,69 @@
+{
+  "title": "MyFavApps",
+  "intro": "Prywatna, na bieżąco uzupełniana lista ulubionych aplikacji, stron WWW, narzędzi i skilli AI, podzielona według zastosowania.",
+  "repoUrl": "https://github.com/miclow86/MyFavApps",
+  "categories": [
+    { "id": "ai", "name": "AI", "icon": "🧠" },
+    { "id": "editors", "name": "Edytory tekstu i kodu", "icon": "📝" },
+    { "id": "productivity", "name": "Produktywność i organizacja", "icon": "📅" },
+    { "id": "system", "name": "Narzędzia systemowe i pakiety", "icon": "🛠️" }
+  ],
+  "apps": [
+    {
+      "name": "T3 Code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "Panel do zarządzania agentami kodującymi (np. Claude Code, Codex) z obsługą osobnych worktree Gita.",
+      "category": "ai",
+      "platforms": ["macOS", "Windows", "Linux", "iOS", "Android", "Web"],
+      "tags": ["Darmowe", "Open Source"]
+    },
+    {
+      "name": "miodkuj",
+      "url": "https://github.com/bartekpucek/miodkuj",
+      "description": "Skill AI do redagowania polskich tekstów. Usuwa chatowy styl, kalki i żargon bez zmiany sensu.",
+      "category": "ai",
+      "platforms": [],
+      "tags": ["Darmowe", "Open Source"]
+    },
+    {
+      "name": "humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "description": "Skill AI do usuwania typowych nawyków modeli językowych, oparty na przewodniku Wikipedii \"Signs of AI writing\".",
+      "category": "ai",
+      "platforms": [],
+      "tags": ["Darmowe", "Open Source"]
+    },
+    {
+      "name": "Notepad++",
+      "url": "https://notepad-plus-plus.org/",
+      "description": "Lekki edytor tekstu i kodu z zakładkami, podświetlaniem składni i obsługą wyrażeń regularnych.",
+      "category": "editors",
+      "platforms": ["Windows"],
+      "tags": ["Darmowe", "Open Source"]
+    },
+    {
+      "name": "Itsycal",
+      "url": "https://www.mowglii.com/itsycal/",
+      "description": "Mały kalendarz w pasku menu macOS, zsynchronizowany z systemowym Kalendarzem.",
+      "category": "productivity",
+      "platforms": ["macOS"],
+      "tags": ["Darmowe", "Open Source"]
+    },
+    {
+      "name": "Homebrew",
+      "url": "https://brew.sh/",
+      "description": "Menedżer pakietów do instalowania i aktualizacji programów z terminala.",
+      "category": "system",
+      "platforms": ["macOS", "Linux"],
+      "tags": ["Darmowe", "Open Source"]
+    },
+    {
+      "name": "CaskHub",
+      "url": "https://github.com/alielsokary/CaskHub",
+      "description": "Graficzna nakładka w stylu App Store na Homebrew Casks z obsługą Brewfile.",
+      "category": "system",
+      "platforms": ["macOS"],
+      "tags": ["Darmowe", "Open Source"]
+    }
+  ]
+}

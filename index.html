@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyFavApps — Moje ulubione aplikacje i narzędzia</title>
+  <meta name="description" content="Prywatna, na bieżąco uzupełniana lista ulubionych aplikacji, stron WWW, narzędzi i skilli AI.">
+  <style>
+    :root {
+      --bg: #f8f9fb;
+      --surface: #ffffff;
+      --surface-hover: #fcfdff;
+      --border: #e5e7eb;
+      --border-hover: #cbd5e1;
+      --text: #111827;
+      --text-muted: #525866;
+      --text-subtle: #7c8495;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --accent-border: #bfdbfe;
+      --tag-bg: #f3f4f6;
+      --tag-text: #374151;
+      --os-bg: #ecfdf5;
+      --os-text: #047857;
+      --free-bg: #eff6ff;
+      --free-text: #1d4ed8;
+      --freemium-bg: #fffbeb;
+      --freemium-text: #b45309;
+      --paid-bg: #fef2f2;
+      --paid-text: #b91c1c;
+      --shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-hover: 0 6px 18px rgba(15, 23, 42, 0.07);
+      --radius: 12px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --surface-hover: #1c222b;
+      --border: #262c36;
+      --border-hover: #3b4454;
+      --text: #f0f3f6;
+      --text-muted: #9ca3af;
+      --text-subtle: #6e7681;
+      --accent: #60a5fa;
+      --accent-soft: rgba(59, 130, 246, 0.14);
+      --accent-border: rgba(96, 165, 250, 0.35);
+      --tag-bg: #21262d;
+      --tag-text: #c9d1d9;
+      --os-bg: rgba(16, 185, 129, 0.14);
+      --os-text: #34d399;
+      --free-bg: rgba(59, 130, 246, 0.14);
+      --free-text: #60a5fa;
+      --freemium-bg: rgba(245, 158, 11, 0.14);
+      --freemium-text: #fbbf24;
+      --paid-bg: rgba(239, 68, 68, 0.14);
+      --paid-text: #f87171;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+      --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .brand h1 {
+      font-size: 1.85rem;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .intro {
+      margin-top: 8px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      max-width: 660px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 36px;
+      padding: 0 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.84rem;
+      font-weight: 500;
+      text-decoration: none;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--border-hover);
+      background: var(--surface-hover);
+    }
+
+    /* Controls */
+    .controls {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 28px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .search-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1;
+      min-width: 220px;
+    }
+
+    .search-wrap svg {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 16px;
+      height: 16px;
+      color: var(--text-subtle);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 38px;
+      padding: 0 40px 0 36px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent);
+    }
+
+    .search-kbd {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 0.72rem;
+      color: var(--text-subtle);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 1px 6px;
+      background: var(--surface);
+      pointer-events: none;
+    }
+
+    .stats {
+      font-size: 0.82rem;
+      color: var(--text-subtle);
+      white-space: nowrap;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .filter-label {
+      font-size: 0.76rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-subtle);
+      margin-right: 4px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.14s;
+    }
+
+    .pill:hover {
+      border-color: var(--border-hover);
+      color: var(--text);
+    }
+
+    .pill.active {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent);
+    }
+
+    .pill .count {
+      font-size: 0.72rem;
+      opacity: 0.75;
+    }
+
+    /* Sections & Grid */
+    .category-section {
+      margin-bottom: 32px;
+    }
+
+    .category-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .category-header h2 {
+      font-size: 1.05rem;
+      font-weight: 650;
+      letter-spacing: -0.01em;
+    }
+
+    .category-count {
+      font-size: 0.75rem;
+      color: var(--text-subtle);
+      background: var(--tag-bg);
+      padding: 1px 8px;
+      border-radius: 999px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 16px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      text-decoration: none;
+      color: inherit;
+      box-shadow: var(--shadow);
+      transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-hover);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .favicon-box {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: var(--tag-bg);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .favicon-box img {
+      width: 20px;
+      height: 20px;
+      object-fit: contain;
+    }
+
+    .card-title-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .card-title {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .card-arrow {
+      color: var(--text-subtle);
+      font-size: 0.85rem;
+      transition: transform 0.15s, color 0.15s;
+      flex-shrink: 0;
+    }
+
+    .card:hover .card-arrow {
+      transform: translate(2px, -2px);
+      color: var(--accent);
+    }
+
+    .card-desc {
+      font-size: 0.84rem;
+      line-height: 1.48;
+      color: var(--text-muted);
+      flex: 1;
+    }
+
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 2px;
+    }
+
+    .tag {
+      font-size: 0.72rem;
+      font-weight: 500;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--tag-bg);
+      color: var(--tag-text);
+    }
+
+    .tag.open-source {
+      background: var(--os-bg);
+      color: var(--os-text);
+    }
+
+    .tag.darmowe {
+      background: var(--free-bg);
+      color: var(--free-text);
+    }
+
+    .tag.freemium {
+      background: var(--freemium-bg);
+      color: var(--freemium-text);
+    }
+
+    .tag.platne {
+      background: var(--paid-bg);
+      color: var(--paid-text);
+    }
+
+    /* Empty state */
+    .empty {
+      text-align: center;
+      padding: 56px 20px;
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      color: var(--text-muted);
+    }
+
+    .empty p {
+      font-size: 0.95rem;
+      margin-bottom: 12px;
+    }
+
+    .reset-btn {
+      padding: 7px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.84rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .reset-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 0.8rem;
+      color: var(--text-subtle);
+    }
+
+    footer a {
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 24px 14px 48px;
+      }
+      header {
+        flex-direction: column;
+      }
+      .search-kbd {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1><span>⭐</span> <span id="site-title">MyFavApps</span></h1>
+        <p class="intro" id="site-intro">Ładowanie listy...</p>
+      </div>
+      <div class="header-actions">
+        <a class="icon-btn" id="repo-link" href="https://github.com/miclow86/MyFavApps" target="_blank" rel="noopener noreferrer">
+          GitHub ↗
+        </a>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Przełącz motyw">
+          🌙
+        </button>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="Wyszukiwanie i filtry">
+      <div class="search-row">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input class="search-input" id="search" type="search" placeholder="Szukaj po nazwie, opisie lub tagu..." autocomplete="off">
+          <span class="search-kbd">/</span>
+        </div>
+        <span class="stats" id="stats"></span>
+      </div>
+
+      <div class="filter-group" id="category-filters"></div>
+      <div class="filter-group" id="platform-filters"></div>
+    </section>
+
+    <main id="app-list"></main>
+
+    <footer>
+      <span>Licencja: <a href="https://github.com/miclow86/MyFavApps/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">CC0 1.0 Universal</a></span>
+      <a href="https://github.com/miclow86/MyFavApps" target="_blank" rel="noopener noreferrer">github.com/miclow86/MyFavApps</a>
+    </footer>
+  </div>
+
+  <script>
+    const PLATFORM_ICONS = {
+      macOS: '🍎',
+      Windows: '🪟',
+      Linux: '🐧',
+      iOS: '📱',
+      Android: '🤖',
+      Web: '🌐'
+    };
+
+    const TAG_CLASSES = {
+      'Open Source': 'open-source',
+      'Darmowe': 'darmowe',
+      'Freemium': 'freemium',
+      'Płatne': 'platne'
+    };
+
+    const TAG_ICONS = {
+      'Open Source': '🔓',
+      'Darmowe': '🆓',
+      'Freemium': '💎',
+      'Płatne': '💳'
+    };
+
+    let data = null;
+    const state = {
+      query: '',
+      category: 'all',
+      platform: 'all'
+    };
+
+    // Theme handling
+    const root = document.documentElement;
+    const themeBtn = document.getElementById('theme-toggle');
+
+    function applyTheme(theme) {
+      root.setAttribute('data-theme', theme);
+      themeBtn.textContent = theme === 'dark' ? '☀️' : '🌙';
+      themeBtn.title = theme === 'dark' ? 'Przełącz na jasny motyw' : 'Przełącz na ciemny motyw';
+    }
+
+    const savedTheme = localStorage.getItem('myfavapps-theme');
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    applyTheme(savedTheme || (prefersDark ? 'dark' : 'light'));
+
+    themeBtn.addEventListener('click', () => {
+      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      localStorage.setItem('myfavapps-theme', next);
+      applyTheme(next);
+    });
+
+    // Keyboard shortcut '/' for search
+    const searchInput = document.getElementById('search');
+    document.addEventListener('keydown', (e) => {
+      if (e.key === '/' && document.activeElement !== searchInput) {
+        e.preventDefault();
+        searchInput.focus();
+      } else if (e.key === 'Escape' && document.activeElement === searchInput) {
+        searchInput.blur();
+      }
+    });
+
+    searchInput.addEventListener('input', (e) => {
+      state.query = e.target.value.trim().toLowerCase();
+      render();
+    });
+
+    function getDomain(url) {
+      try {
+        return new URL(url).hostname;
+      } catch {
+        return '';
+      }
+    }
+
+    function escapeHtml(str) {
+      return str
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function renderFilters() {
+      const catEl = document.getElementById('category-filters');
+      const platEl = document.getElementById('platform-filters');
+
+      const catCounts = {};
+      data.apps.forEach(a => {
+        catCounts[a.category] = (catCounts[a.category] || 0) + 1;
+      });
+
+      catEl.innerHTML = `<span class="filter-label">Kategoria</span>` +
+        `<button class="pill ${state.category === 'all' ? 'active' : ''}" data-cat="all">Wszystkie <span class="count">${data.apps.length}</span></button>` +
+        data.categories.map(c =>
+          `<button class="pill ${state.category === c.id ? 'active' : ''}" data-cat="${c.id}">${c.icon} ${escapeHtml(c.name)} <span class="count">${catCounts[c.id] || 0}</span></button>`
+        ).join('');
+
+      const platforms = ['macOS', 'Windows', 'Linux', 'iOS', 'Android', 'Web'].filter(p =>
+        data.apps.some(a => a.platforms.includes(p))
+      );
+
+      platEl.innerHTML = `<span class="filter-label">Platforma</span>` +
+        `<button class="pill ${state.platform === 'all' ? 'active' : ''}" data-plat="all">Wszystkie</button>` +
+        platforms.map(p =>
+          `<button class="pill ${state.platform === p ? 'active' : ''}" data-plat="${p}">${PLATFORM_ICONS[p] || ''} ${p}</button>`
+        ).join('');
+
+      catEl.querySelectorAll('.pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.category = btn.dataset.cat;
+          renderFilters();
+          render();
+        });
+      });
+
+      platEl.querySelectorAll('.pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.platform = btn.dataset.plat;
+          renderFilters();
+          render();
+        });
+      });
+    }
+
+    function matches(app) {
+      if (state.category !== 'all' && app.category !== state.category) return false;
+      if (state.platform !== 'all' && !app.platforms.includes(state.platform)) return false;
+      if (state.query) {
+        const hay = [app.name, app.description, ...app.platforms, ...app.tags].join(' ').toLowerCase();
+        if (!hay.includes(state.query)) return false;
+      }
+      return true;
+    }
+
+    function cardHtml(app) {
+      const domain = getDomain(app.url);
+      const initial = escapeHtml(app.name.charAt(0).toUpperCase());
+      const faviconUrl = domain ? `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=64` : '';
+
+      const platformTags = app.platforms.map(p =>
+        `<span class="tag">${PLATFORM_ICONS[p] || ''} ${escapeHtml(p)}</span>`
+      ).join('');
+
+      const modelTags = app.tags.map(t => {
+        const cls = TAG_CLASSES[t] || '';
+        const ico = TAG_ICONS[t] || '';
+        return `<span class="tag ${cls}">${ico} ${escapeHtml(t)}</span>`;
+      }).join('');
+
+      return `
+        <a class="card" href="${escapeHtml(app.url)}" target="_blank" rel="noopener noreferrer">
+          <div class="card-top">
+            <div class="favicon-box">
+              ${faviconUrl ? `<img src="${faviconUrl}" alt="" loading="lazy" onerror="this.remove(); this.parentElement.textContent='${initial}';">` : initial}
+            </div>
+            <div class="card-title-wrap">
+              <span class="card-title">${escapeHtml(app.name)}</span>
+              <span class="card-arrow">↗</span>
+            </div>
+          </div>
+          <p class="card-desc">${escapeHtml(app.description)}</p>
+          <div class="card-tags">${platformTags}${modelTags}</div>
+        </a>
+      `;
+    }
+
+    function render() {
+      const main = document.getElementById('app-list');
+      const stats = document.getElementById('stats');
+      const filtered = data.apps.filter(matches);
+
+      stats.textContent = `${filtered.length} z ${data.apps.length}`;
+
+      if (filtered.length === 0) {
+        main.innerHTML = `
+          <div class="empty">
+            <p>Brak pozycji pasujących do wybranych filtrów.</p>
+            <button class="reset-btn" id="reset-filters" type="button">Wyczyść filtry</button>
+          </div>
+        `;
+        document.getElementById('reset-filters').addEventListener('click', () => {
+          state.query = '';
+          state.category = 'all';
+          state.platform = 'all';
+          searchInput.value = '';
+          renderFilters();
+          render();
+        });
+        return;
+      }
+
+      const categoriesToShow = state.category === 'all'
+        ? data.categories
+        : data.categories.filter(c => c.id === state.category);
+
+      main.innerHTML = categoriesToShow.map(cat => {
+        const items = filtered.filter(a => a.category === cat.id);
+        if (items.length === 0) return '';
+        return `
+          <section class="category-section">
+            <div class="category-header">
+              <span>${cat.icon}</span>
+              <h2>${escapeHtml(cat.name)}</h2>
+              <span class="category-count">${items.length}</span>
+            </div>
+            <div class="grid">
+              ${items.map(cardHtml).join('')}
+            </div>
+          </section>
+        `;
+      }).join('');
+    }
+
+    async function init() {
+      try {
+        const res = await fetch('apps.json');
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        data = await res.json();
+        document.getElementById('site-title').textContent = data.title || 'MyFavApps';
+        document.getElementById('site-intro').textContent = data.intro || '';
+        if (data.repoUrl) {
+          document.getElementById('repo-link').href = data.repoUrl;
+        }
+        renderFilters();
+        render();
+      } catch (err) {
+        document.getElementById('app-list').innerHTML = `
+          <div class="empty">
+            <p>Nie udało się wczytać pliku <code>apps.json</code>. Jeśli otwierasz plik lokalnie przez <code>file://</code>, uruchom go przez GitHub Pages albo lokalny serwer HTTP.</p>
+          </div>
+        `;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>

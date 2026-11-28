@@ -1,11 +1,14 @@
 # ⭐ MyFavApps
 
 [![License: CC0-1.0](https://img.shields.io/badge/Licencja-CC0_1.0-lightgrey.svg?style=flat-square)](LICENSE)
+[![GitHub Pages](https://img.shields.io/badge/Strona-miclow86.github.io%2FMyFavApps-2563eb?style=flat-square)](https://miclow86.github.io/MyFavApps/)
 ![Status](https://img.shields.io/badge/Status-W_budowie-blue?style=flat-square)
 ![Platformy](https://img.shields.io/badge/Platformy-macOS_%7C_Windows_%7C_iOS_%7C_Android_%7C_Web-informational?style=flat-square)
 
 <!-- Miejsce na własny wstęp -->
 > Prywatna, na bieżąco uzupełniana lista ulubionych aplikacji, stron WWW, narzędzi i skilli AI, podzielona według zastosowania.
+>
+> 🌐 **Wersja interaktywna (z wyszukiwarką i filtrami):** [miclow86.github.io/MyFavApps](https://miclow86.github.io/MyFavApps/)
 
 ## 🧭 Spis treści
 
