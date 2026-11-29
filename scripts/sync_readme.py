@@ -43,11 +43,15 @@ def format_app(app: dict) -> str:
     title = f"**[{name}]({url})**" if url else f"**{name}**"
     icons = []
     if url and url != github:
-        icons.append(f'<a href="{url}" title="Oficjalna strona">🌐</a>')
+        icons.append(
+            f'<a href="{url}" title="Oficjalna strona">'
+            f'<img src="assets/icons/globe.svg" width="13" height="13" alt="WWW">'
+            f"</a>"
+        )
     if github:
         icons.append(
             f'<a href="{github}" title="Repozytorium GitHub">'
-            f'<img src="https://cdn.simpleicons.org/github/6e7681" width="13" height="13" alt="GitHub">'
+            f'<img src="assets/icons/github.svg" width="13" height="13" alt="GitHub">'
             f"</a>"
         )
     icons_str = (" " + " ".join(icons)) if icons else ""
