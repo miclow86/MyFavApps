@@ -45,6 +45,8 @@ def format_app(app: dict) -> str:
         badges.append("`⭐ Top`")
     if app.get("status") == "testing":
         badges.append("`🧪 W testach`")
+    elif app.get("status") == "watching":
+        badges.append("`👀 Obserwacja`")
 
     title_line = f"- {title}" + (" " + " ".join(badges) if badges else "")
 
@@ -117,6 +119,7 @@ def build_readme(data: dict) -> str:
 **Status:**
 - `⭐ Top`: szczególnie polecane
 - `🧪 W testach`: aplikacja w trakcie sprawdzania
+- `👀 Obserwacja`: aplikacja obserwowana (do sprawdzenia w przyszłości)
 
 **Platformy:**
 `🍎 macOS` `🪟 Windows` `🐧 Linux` `📱 iOS` `🤖 Android` `🌐 Web`

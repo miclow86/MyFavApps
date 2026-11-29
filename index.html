@@ -33,6 +33,8 @@
       --paid-text: #b91c1c;
       --testing-bg: #f5f3ff;
       --testing-text: #6d28d9;
+      --watching-bg: #ecfeff;
+      --watching-text: #0e7490;
       --top-bg: #fef9c3;
       --top-text: #a16207;
       --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
@@ -68,6 +70,8 @@
       --paid-text: #f87171;
       --testing-bg: rgba(139, 92, 246, 0.16);
       --testing-text: #c4b5fd;
+      --watching-bg: rgba(6, 182, 212, 0.16);
+      --watching-text: #67e8f9;
       --top-bg: rgba(234, 179, 8, 0.16);
       --top-text: #facc15;
       --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
@@ -563,6 +567,7 @@
     .tag.freemium { background: var(--freemium-bg); color: var(--freemium-text); }
     .tag.platne { background: var(--paid-bg); color: var(--paid-text); }
     .tag.testing { background: var(--testing-bg); color: var(--testing-text); }
+    .tag.watching { background: var(--watching-bg); color: var(--watching-text); }
     .tag.top { background: var(--top-bg); color: var(--top-text); font-weight: 600; }
 
     .arrow {
@@ -1016,11 +1021,13 @@
 
       const topCount = data.apps.filter(a => a.top).length;
       const testingCount = data.apps.filter(a => a.status === 'testing').length;
+      const watchingCount = data.apps.filter(a => a.status === 'watching').length;
 
       statusEl.innerHTML =
         (topCount > 0 ? `<button class="chip ${state.onlyTop ? 'active' : ''}" data-top="toggle">⭐ Tylko Top (${topCount})</button>` : '') +
         `<button class="chip ${state.testing === 'hide' ? 'active' : ''}" data-testing="hide">✅ Bez testowych</button>` +
-        (testingCount > 0 ? `<button class="chip ${state.testing === 'only' ? 'active' : ''}" data-testing="only">🧪 Tylko w testach (${testingCount})</button>` : '');
+        (testingCount > 0 ? `<button class="chip ${state.testing === 'only' ? 'active' : ''}" data-testing="only">🧪 W testach (${testingCount})</button>` : '') +
+        (watchingCount > 0 ? `<button class="chip ${state.testing === 'watching' ? 'active' : ''}" data-testing="watching">👀 Obserwacja (${watchingCount})</button>` : '');
 
       const platforms = ['macOS', 'Windows', 'Linux', 'iOS', 'Android', 'Web'].filter(p =>
         data.apps.some(a => (a.platforms || []).includes(p))
@@ -1092,8 +1099,9 @@
       if (state.platform !== 'all' && !(app.platforms || []).includes(state.platform)) return false;
       if (state.tag !== 'all' && !(app.tags || []).includes(state.tag)) return false;
       if (state.onlyTop && !app.top) return false;
-      if (state.testing === 'hide' && app.status === 'testing') return false;
+      if (state.testing === 'hide' && (app.status === 'testing' || app.status === 'watching')) return false;
       if (state.testing === 'only' && app.status !== 'testing') return false;
+      if (state.testing === 'watching' && app.status !== 'watching') return false;
       if (state.query) {
         const hay = [
           app.name,
@@ -1110,7 +1118,8 @@
     function renderBadges(app) {
       const topBadge = app.top ? `<span class="tag top">⭐ Top</span>` : '';
       const testBadge = app.status === 'testing' ? `<span class="tag testing">🧪 W testach</span>` : '';
-      return topBadge + testBadge;
+      const watchBadge = app.status === 'watching' ? `<span class="tag watching">👀 Obserwacja</span>` : '';
+      return topBadge + testBadge + watchBadge;
     }
 
     function renderTags(app) {

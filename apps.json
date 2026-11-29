@@ -45,11 +45,11 @@
       "tags": ["Darmowe", "Open Source"]
     },
     {
-      "name": "Nextpad++",
-      "url": "https://nextpad.org/",
-      "description": "Natywny port Notepad++ na macOS z podświetlaniem składni i wyszukiwaniem z wyrażeniami regularnymi.",
+      "name": "NotepadNext",
+      "url": "https://github.com/dail8859/NotepadNext",
+      "description": "Wieloplatformowy edytor tekstu i kodu wzorowany na Notepad++, z zakładkami, podświetlaniem składni i obsługą wyrażeń regularnych.",
       "category": "editors",
-      "platforms": ["macOS"],
+      "platforms": ["macOS", "Windows", "Linux"],
       "tags": ["Darmowe", "Open Source"]
     },
     {
@@ -210,12 +210,21 @@
       "status": "testing"
     },
     {
+      "name": "KeePassium",
+      "url": "https://keepassium.com/",
+      "description": "Otwartoźródłowy klient KeePass (.kdbx) dla iOS i macOS ze wsparciem dla YubiKey, Face ID i synchronizacji przez własną chmurę.",
+      "category": "security",
+      "platforms": ["macOS", "iOS"],
+      "tags": ["Freemium", "Open Source"]
+    },
+    {
       "name": "PanicVault",
       "url": "https://www.panicvault.org/",
       "description": "Natywny menedżer haseł offline dla macOS i iOS oparty na otwartym formacie KeePass (.kdbx), z jednorazową płatnością bez subskrypcji.",
       "category": "security",
       "platforms": ["macOS", "iOS"],
-      "tags": ["Płatne"]
+      "tags": ["Płatne"],
+      "status": "watching"
     }
   ]
 }

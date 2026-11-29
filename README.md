@@ -3,7 +3,7 @@
 
 [![License: CC0-1.0](https://img.shields.io/badge/Licencja-CC0_1.0-lightgrey.svg?style=flat-square)](LICENSE)
 [![GitHub Pages](https://img.shields.io/badge/Strona-miclow86.github.io%2FMyFavApps-2563eb?style=flat-square)](https://miclow86.github.io/MyFavApps/)
-![Pozycje](https://img.shields.io/badge/Pozycje-25-blue?style=flat-square)
+![Pozycje](https://img.shields.io/badge/Pozycje-26-blue?style=flat-square)
 ![Platformy](https://img.shields.io/badge/Platformy-macOS_%7C_Windows_%7C_iOS_%7C_Android_%7C_Web-informational?style=flat-square)
 
 <!-- Miejsce na własny wstęp (edytuj pole "intro" w apps.json) -->
@@ -33,6 +33,7 @@
 **Status:**
 - `⭐ Top`: szczególnie polecane
 - `🧪 W testach`: aplikacja w trakcie sprawdzania
+- `👀 Obserwacja`: aplikacja obserwowana (do sprawdzenia w przyszłości)
 
 **Platformy:**
 `🍎 macOS` `🪟 Windows` `🐧 Linux` `📱 iOS` `🤖 Android` `🌐 Web`
@@ -56,9 +57,9 @@
 - **[Notepad++](https://notepad-plus-plus.org/)**<br>
   <sub>Lekki edytor tekstu i kodu z zakładkami, podświetlaniem składni i obsługą wyrażeń regularnych.</sub><br>
   <sub>`🪟 Windows` `🆓 Darmowe` `🔓 Open Source`</sub>
-- **[Nextpad++](https://nextpad.org/)**<br>
-  <sub>Natywny port Notepad++ na macOS z podświetlaniem składni i wyszukiwaniem z wyrażeniami regularnymi.</sub><br>
-  <sub>`🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[NotepadNext](https://github.com/dail8859/NotepadNext)**<br>
+  <sub>Wieloplatformowy edytor tekstu i kodu wzorowany na Notepad++, z zakładkami, podświetlaniem składni i obsługą wyrażeń regularnych.</sub><br>
+  <sub>`🍎 macOS` `🪟 Windows` `🐧 Linux` `🆓 Darmowe` `🔓 Open Source`</sub>
 
 ## 📅 Produktywność i organizacja
 
@@ -89,7 +90,10 @@
 
 ## 🔐 Bezpieczeństwo i hasła
 
-- **[PanicVault](https://www.panicvault.org/)**<br>
+- **[KeePassium](https://keepassium.com/)**<br>
+  <sub>Otwartoźródłowy klient KeePass (.kdbx) dla iOS i macOS ze wsparciem dla YubiKey, Face ID i synchronizacji przez własną chmurę.</sub><br>
+  <sub>`🍎 macOS` `📱 iOS` `💎 Freemium` `🔓 Open Source`</sub>
+- **[PanicVault](https://www.panicvault.org/)** `👀 Obserwacja`<br>
   <sub>Natywny menedżer haseł offline dla macOS i iOS oparty na otwartym formacie KeePass (.kdbx), z jednorazową płatnością bez subskrypcji.</sub><br>
   <sub>`🍎 macOS` `📱 iOS` `💳 Płatne`</sub>
 
