@@ -7,14 +7,17 @@
   <meta name="description" content="Prywatna, na bieżąco uzupełniana lista ulubionych aplikacji, stron WWW, narzędzi i skilli AI.">
   <style>
     :root {
-      --bg: #f8f9fb;
+      --bg: #f6f7f9;
       --surface: #ffffff;
-      --surface-hover: #fcfdff;
+      --surface-muted: #f1f3f6;
+      --surface-hover: #f8fafc;
+      --header-bg: rgba(246, 247, 249, 0.82);
       --border: #e5e7eb;
+      --border-subtle: #eef0f3;
       --border-hover: #cbd5e1;
-      --text: #111827;
+      --text: #0f172a;
       --text-muted: #525866;
-      --text-subtle: #7c8495;
+      --text-subtle: #808898;
       --accent: #2563eb;
       --accent-soft: #eff6ff;
       --accent-border: #bfdbfe;
@@ -28,25 +31,33 @@
       --freemium-text: #b45309;
       --paid-bg: #fef2f2;
       --paid-text: #b91c1c;
-      --shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
-      --shadow-hover: 0 6px 18px rgba(15, 23, 42, 0.07);
+      --testing-bg: #f5f3ff;
+      --testing-text: #6d28d9;
+      --top-bg: #fef9c3;
+      --top-text: #a16207;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.06);
       --radius: 12px;
+      --radius-sm: 8px;
     }
 
     [data-theme="dark"] {
-      --bg: #0d1117;
-      --surface: #161b22;
-      --surface-hover: #1c222b;
-      --border: #262c36;
-      --border-hover: #3b4454;
-      --text: #f0f3f6;
-      --text-muted: #9ca3af;
-      --text-subtle: #6e7681;
+      --bg: #0c0f14;
+      --surface: #141921;
+      --surface-muted: #1b212c;
+      --surface-hover: #1a202b;
+      --header-bg: rgba(12, 15, 20, 0.82);
+      --border: #232a36;
+      --border-subtle: #1c222d;
+      --border-hover: #374151;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --text-subtle: #64748b;
       --accent: #60a5fa;
       --accent-soft: rgba(59, 130, 246, 0.14);
       --accent-border: rgba(96, 165, 250, 0.35);
-      --tag-bg: #21262d;
-      --tag-text: #c9d1d9;
+      --tag-bg: #1e2532;
+      --tag-text: #cbd5e1;
       --os-bg: rgba(16, 185, 129, 0.14);
       --os-text: #34d399;
       --free-bg: rgba(59, 130, 246, 0.14);
@@ -55,8 +66,12 @@
       --freemium-text: #fbbf24;
       --paid-bg: rgba(239, 68, 68, 0.14);
       --paid-text: #f87171;
-      --shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
-      --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.35);
+      --testing-bg: rgba(139, 92, 246, 0.16);
+      --testing-text: #c4b5fd;
+      --top-bg: rgba(234, 179, 8, 0.16);
+      --top-text: #facc15;
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+      --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
     }
 
     * {
@@ -74,55 +89,147 @@
       min-height: 100vh;
     }
 
-    .container {
-      max-width: 1040px;
+    /* Sticky Topbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: var(--header-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1180px;
       margin: 0 auto;
-      padding: 40px 20px 72px;
-    }
-
-    /* Header */
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 16px;
-      margin-bottom: 28px;
-    }
-
-    .brand h1 {
-      font-size: 1.85rem;
-      font-weight: 700;
-      letter-spacing: -0.025em;
+      padding: 12px 20px;
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 14px;
     }
 
-    .intro {
-      margin-top: 8px;
-      color: var(--text-muted);
-      font-size: 0.95rem;
-      max-width: 660px;
-    }
-
-    .header-actions {
+    .brand {
       display: flex;
       align-items: center;
       gap: 8px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
       flex-shrink: 0;
+    }
+
+    .brand-count {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-subtle);
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      padding: 1px 7px;
+      border-radius: 999px;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    .search-wrap svg {
+      position: absolute;
+      left: 11px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 15px;
+      height: 15px;
+      color: var(--text-subtle);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 36px;
+      padding: 0 46px 0 34px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.86rem;
+      outline: none;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .search-kbd {
+      position: absolute;
+      right: 9px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 0.7rem;
+      color: var(--text-subtle);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 1px 5px;
+      background: var(--surface-muted);
+      pointer-events: none;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .segmented {
+      display: inline-flex;
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 2px;
+    }
+
+    .seg-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      height: 28px;
+      padding: 0 9px;
+      border: none;
+      border-radius: 7px;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.14s, color 0.14s;
+    }
+
+    .seg-btn.active {
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: var(--shadow-sm);
     }
 
     .icon-btn {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      height: 36px;
-      padding: 0 12px;
+      justify-content: center;
+      gap: 5px;
+      height: 34px;
+      padding: 0 10px;
       border-radius: 9px;
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text);
-      font-size: 0.84rem;
+      font-size: 0.8rem;
       font-weight: 500;
       text-decoration: none;
       cursor: pointer;
@@ -134,179 +241,367 @@
       background: var(--surface-hover);
     }
 
-    /* Controls */
-    .controls {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 16px;
-      margin-bottom: 28px;
-      box-shadow: var(--shadow);
+    /* Main Shell */
+    .shell {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 26px 20px 64px;
+      display: grid;
+      grid-template-columns: 230px 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      position: sticky;
+      top: 76px;
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 20px;
     }
 
-    .search-row {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .search-wrap {
-      position: relative;
-      flex: 1;
-      min-width: 220px;
-    }
-
-    .search-wrap svg {
-      position: absolute;
-      left: 12px;
-      top: 50%;
-      transform: translateY(-50%);
-      width: 16px;
-      height: 16px;
-      color: var(--text-subtle);
-      pointer-events: none;
-    }
-
-    .search-input {
-      width: 100%;
-      height: 38px;
-      padding: 0 40px 0 36px;
-      border-radius: 9px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
-      font-size: 0.9rem;
-      outline: none;
-      transition: border-color 0.15s;
-    }
-
-    .search-input:focus {
-      border-color: var(--accent);
-    }
-
-    .search-kbd {
-      position: absolute;
-      right: 10px;
-      top: 50%;
-      transform: translateY(-50%);
-      font-size: 0.72rem;
-      color: var(--text-subtle);
-      border: 1px solid var(--border);
-      border-radius: 5px;
-      padding: 1px 6px;
-      background: var(--surface);
-      pointer-events: none;
-    }
-
-    .stats {
-      font-size: 0.82rem;
-      color: var(--text-subtle);
-      white-space: nowrap;
-    }
-
-    .filter-group {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .filter-label {
-      font-size: 0.76rem;
-      font-weight: 600;
+    .side-block h3 {
+      font-size: 0.7rem;
+      font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.06em;
       color: var(--text-subtle);
-      margin-right: 4px;
+      margin-bottom: 8px;
+      padding: 0 8px;
     }
 
-    .pill {
-      display: inline-flex;
+    .cat-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .cat-btn {
+      display: flex;
       align-items: center;
-      gap: 5px;
-      padding: 4px 10px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
+      justify-content: space-between;
+      gap: 8px;
+      width: 100%;
+      padding: 7px 10px;
+      border: 1px solid transparent;
+      border-radius: var(--radius-sm);
       background: transparent;
       color: var(--text-muted);
-      font-size: 0.8rem;
+      font-size: 0.84rem;
       font-weight: 500;
+      text-align: left;
       cursor: pointer;
-      transition: all 0.14s;
+      transition: background 0.12s, color 0.12s;
     }
 
-    .pill:hover {
+    .cat-btn:hover {
+      background: var(--surface-muted);
+      color: var(--text);
+    }
+
+    .cat-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .cat-btn-left {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      min-width: 0;
+    }
+
+    .cat-btn-label {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .cat-count {
+      font-size: 0.72rem;
+      color: var(--text-subtle);
+      flex-shrink: 0;
+    }
+
+    .cat-btn.active .cat-count {
+      color: var(--accent);
+    }
+
+    .chip-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      padding: 0 4px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 0.76rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.13s;
+    }
+
+    .chip:hover {
       border-color: var(--border-hover);
       color: var(--text);
     }
 
-    .pill.active {
+    .chip.active {
       background: var(--accent-soft);
       border-color: var(--accent-border);
       color: var(--accent);
     }
 
-    .pill .count {
-      font-size: 0.72rem;
-      opacity: 0.75;
+    /* Content Area */
+    .content-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
     }
 
-    /* Sections & Grid */
+    .intro {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      max-width: 620px;
+    }
+
+    .results-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.78rem;
+      color: var(--text-subtle);
+      white-space: nowrap;
+    }
+
+    .clear-link {
+      border: none;
+      background: none;
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 500;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .clear-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Category Section */
     .category-section {
-      margin-bottom: 32px;
+      margin-bottom: 26px;
     }
 
     .category-header {
       display: flex;
       align-items: center;
-      gap: 8px;
-      margin-bottom: 14px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--border);
+      gap: 7px;
+      margin-bottom: 10px;
+      padding: 0 2px;
     }
 
     .category-header h2 {
-      font-size: 1.05rem;
+      font-size: 0.92rem;
       font-weight: 650;
       letter-spacing: -0.01em;
     }
 
-    .category-count {
-      font-size: 0.75rem;
+    .category-badge {
+      font-size: 0.7rem;
+      font-weight: 600;
       color: var(--text-subtle);
-      background: var(--tag-bg);
-      padding: 1px 8px;
+      background: var(--surface-muted);
+      padding: 1px 7px;
       border-radius: 999px;
     }
 
+    /* Compact Row List View */
+    .list-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 11px 14px;
+      text-decoration: none;
+      color: inherit;
+      border-bottom: 1px solid var(--border-subtle);
+      transition: background 0.12s;
+    }
+
+    .row:last-child {
+      border-bottom: none;
+    }
+
+    .row:hover {
+      background: var(--surface-hover);
+    }
+
+    .row-main {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .favicon {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+      margin-top: 1px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .favicon img {
+      width: 18px;
+      height: 18px;
+      object-fit: contain;
+    }
+
+    .row-text {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .row-title-line {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .app-name {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .row:hover .app-name,
+    .card:hover .app-name {
+      color: var(--accent);
+    }
+
+    .app-domain {
+      font-size: 0.73rem;
+      color: var(--text-subtle);
+    }
+
+    .app-desc {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.42;
+      margin-top: 2px;
+    }
+
+    .app-note {
+      display: inline-block;
+      margin-top: 4px;
+      font-size: 0.74rem;
+      color: var(--text-subtle);
+      font-style: italic;
+    }
+
+    .row-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 4px;
+      max-width: 250px;
+    }
+
+    .tag {
+      font-size: 0.7rem;
+      font-weight: 500;
+      padding: 2px 6px;
+      border-radius: 5px;
+      background: var(--tag-bg);
+      color: var(--tag-text);
+      white-space: nowrap;
+    }
+
+    .tag.open-source { background: var(--os-bg); color: var(--os-text); }
+    .tag.darmowe { background: var(--free-bg); color: var(--free-text); }
+    .tag.freemium { background: var(--freemium-bg); color: var(--freemium-text); }
+    .tag.platne { background: var(--paid-bg); color: var(--paid-text); }
+    .tag.testing { background: var(--testing-bg); color: var(--testing-text); }
+    .tag.top { background: var(--top-bg); color: var(--top-text); font-weight: 600; }
+
+    .arrow {
+      color: var(--text-subtle);
+      font-size: 0.82rem;
+      transition: transform 0.14s, color 0.14s;
+    }
+
+    .row:hover .arrow,
+    .card:hover .arrow {
+      transform: translate(2px, -2px);
+      color: var(--accent);
+    }
+
+    /* Card Grid View */
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-      gap: 14px;
+      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+      gap: 12px;
     }
 
     .card {
       display: flex;
       flex-direction: column;
-      gap: 10px;
-      padding: 16px;
+      gap: 9px;
+      padding: 14px;
       border-radius: var(--radius);
       border: 1px solid var(--border);
       background: var(--surface);
       text-decoration: none;
       color: inherit;
-      box-shadow: var(--shadow);
-      transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.14s, border-color 0.14s, box-shadow 0.14s;
     }
 
     .card:hover {
       transform: translateY(-2px);
       border-color: var(--border-hover);
-      box-shadow: var(--shadow-hover);
+      box-shadow: var(--shadow-md);
     }
 
     .card-top {
@@ -315,112 +610,46 @@
       gap: 10px;
     }
 
-    .favicon-box {
+    .card-top .favicon {
       width: 32px;
       height: 32px;
-      border-radius: 8px;
-      background: var(--tag-bg);
-      border: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      flex-shrink: 0;
-      font-size: 0.85rem;
-      font-weight: 700;
-      color: var(--text-muted);
+      margin-top: 0;
     }
 
-    .favicon-box img {
-      width: 20px;
-      height: 20px;
-      object-fit: contain;
-    }
-
-    .card-title-wrap {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
+    .card-head-text {
       flex: 1;
       min-width: 0;
     }
 
-    .card-title {
-      font-size: 0.96rem;
-      font-weight: 600;
-      color: var(--text);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .card-arrow {
-      color: var(--text-subtle);
-      font-size: 0.85rem;
-      transition: transform 0.15s, color 0.15s;
-      flex-shrink: 0;
-    }
-
-    .card:hover .card-arrow {
-      transform: translate(2px, -2px);
-      color: var(--accent);
-    }
-
-    .card-desc {
-      font-size: 0.84rem;
-      line-height: 1.48;
-      color: var(--text-muted);
-      flex: 1;
-    }
-
-    .card-tags {
+    .card-title-row {
       display: flex;
-      flex-wrap: wrap;
-      gap: 5px;
-      margin-top: 2px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
     }
 
-    .tag {
-      font-size: 0.72rem;
-      font-weight: 500;
-      padding: 2px 7px;
-      border-radius: 6px;
-      background: var(--tag-bg);
-      color: var(--tag-text);
+    .card .app-desc {
+      flex: 1;
+      margin-top: 0;
     }
 
-    .tag.open-source {
-      background: var(--os-bg);
-      color: var(--os-text);
-    }
-
-    .tag.darmowe {
-      background: var(--free-bg);
-      color: var(--free-text);
-    }
-
-    .tag.freemium {
-      background: var(--freemium-bg);
-      color: var(--freemium-text);
-    }
-
-    .tag.platne {
-      background: var(--paid-bg);
-      color: var(--paid-text);
+    .card .tags {
+      justify-content: flex-start;
+      max-width: none;
     }
 
     /* Empty state */
     .empty {
       text-align: center;
-      padding: 56px 20px;
+      padding: 48px 20px;
       border: 1px dashed var(--border);
       border-radius: var(--radius);
+      background: var(--surface);
       color: var(--text-muted);
     }
 
     .empty p {
-      font-size: 0.95rem;
+      font-size: 0.9rem;
       margin-bottom: 12px;
     }
 
@@ -428,9 +657,9 @@
       padding: 7px 14px;
       border-radius: 8px;
       border: 1px solid var(--border);
-      background: var(--surface);
+      background: var(--bg);
       color: var(--text);
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 500;
       cursor: pointer;
     }
@@ -441,15 +670,16 @@
     }
 
     footer {
-      margin-top: 48px;
-      padding-top: 20px;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 18px 20px 36px;
       border-top: 1px solid var(--border);
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
       gap: 10px;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       color: var(--text-subtle);
     }
 
@@ -463,60 +693,145 @@
       text-decoration: underline;
     }
 
-    @media (max-width: 600px) {
-      .container {
-        padding: 24px 14px 48px;
+    /* Responsive */
+    @media (max-width: 860px) {
+      .shell {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding-top: 18px;
       }
-      header {
+
+      .sidebar {
+        position: static;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 12px;
+        gap: 12px;
+      }
+
+      .cat-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 5px;
+      }
+
+      .cat-btn {
+        width: auto;
+        padding: 4px 9px;
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        font-size: 0.78rem;
+      }
+
+      .row {
         flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
       }
-      .search-kbd {
+
+      .row-right {
+        width: 100%;
+        justify-content: space-between;
+        padding-left: 39px;
+      }
+
+      .tags {
+        justify-content: flex-start;
+        max-width: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .topbar-inner {
+        flex-wrap: wrap;
+        padding: 10px 14px;
+      }
+
+      .search-wrap {
+        order: 3;
+        max-width: none;
+        width: 100%;
+      }
+
+      .search-kbd,
+      .app-domain {
         display: none;
       }
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="brand">
-        <h1><span>⭐</span> <span id="site-title">MyFavApps</span></h1>
-        <p class="intro" id="site-intro">Ładowanie listy...</p>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./">
+        <span>⭐</span>
+        <span id="site-title">MyFavApps</span>
+        <span class="brand-count" id="total-count">0</span>
+      </a>
+
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input class="search-input" id="search" type="search" placeholder="Szukaj aplikacji, opisu, platformy..." autocomplete="off">
+        <span class="search-kbd">⌘K</span>
       </div>
-      <div class="header-actions">
+
+      <div class="topbar-actions">
+        <div class="segmented" role="group" aria-label="Widok listy">
+          <button class="seg-btn active" id="view-list" type="button" title="Kompaktowa lista">☰ Lista</button>
+          <button class="seg-btn" id="view-cards" type="button" title="Widok kart">⊞ Karty</button>
+        </div>
         <a class="icon-btn" id="repo-link" href="https://github.com/miclow86/MyFavApps" target="_blank" rel="noopener noreferrer">
           GitHub ↗
         </a>
-        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Przełącz motyw">
-          🌙
-        </button>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Przełącz motyw">🌙</button>
       </div>
-    </header>
+    </div>
+  </header>
 
-    <section class="controls" aria-label="Wyszukiwanie i filtry">
-      <div class="search-row">
-        <div class="search-wrap">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="11" cy="11" r="8"></circle>
-            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-          </svg>
-          <input class="search-input" id="search" type="search" placeholder="Szukaj po nazwie, opisie lub tagu..." autocomplete="off">
-          <span class="search-kbd">/</span>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Filtry">
+      <div class="side-block">
+        <h3>Kategorie</h3>
+        <div class="cat-list" id="category-filters"></div>
+      </div>
+
+      <div class="side-block">
+        <h3>Status</h3>
+        <div class="chip-wrap" id="status-filters"></div>
+      </div>
+
+      <div class="side-block">
+        <h3>Platformy</h3>
+        <div class="chip-wrap" id="platform-filters"></div>
+      </div>
+
+      <div class="side-block">
+        <h3>Model i licencja</h3>
+        <div class="chip-wrap" id="tag-filters"></div>
+      </div>
+    </aside>
+
+    <main>
+      <div class="content-head">
+        <p class="intro" id="site-intro">Ładowanie listy...</p>
+        <div class="results-meta">
+          <span id="stats"></span>
+          <button class="clear-link" id="clear-all" type="button" hidden>Wyczyść filtry</button>
         </div>
-        <span class="stats" id="stats"></span>
       </div>
 
-      <div class="filter-group" id="category-filters"></div>
-      <div class="filter-group" id="platform-filters"></div>
-    </section>
-
-    <main id="app-list"></main>
-
-    <footer>
-      <span>Licencja: <a href="https://github.com/miclow86/MyFavApps/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">CC0 1.0 Universal</a></span>
-      <a href="https://github.com/miclow86/MyFavApps" target="_blank" rel="noopener noreferrer">github.com/miclow86/MyFavApps</a>
-    </footer>
+      <div id="app-list"></div>
+    </main>
   </div>
+
+  <footer>
+    <span>Licencja: <a href="https://github.com/miclow86/MyFavApps/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">CC0 1.0 Universal</a></span>
+    <a href="https://github.com/miclow86/MyFavApps" target="_blank" rel="noopener noreferrer">github.com/miclow86/MyFavApps</a>
+  </footer>
 
   <script>
     const PLATFORM_ICONS = {
@@ -546,17 +861,21 @@
     const state = {
       query: '',
       category: 'all',
-      platform: 'all'
+      platform: 'all',
+      tag: 'all',
+      testing: 'all', // 'all' | 'hide' | 'only'
+      onlyTop: false,
+      view: localStorage.getItem('myfavapps-view') || 'list'
     };
 
-    // Theme handling
+    // Theme
     const root = document.documentElement;
     const themeBtn = document.getElementById('theme-toggle');
 
     function applyTheme(theme) {
       root.setAttribute('data-theme', theme);
       themeBtn.textContent = theme === 'dark' ? '☀️' : '🌙';
-      themeBtn.title = theme === 'dark' ? 'Przełącz na jasny motyw' : 'Przełącz na ciemny motyw';
+      themeBtn.title = theme === 'dark' ? 'Jasny motyw' : 'Ciemny motyw';
     }
 
     const savedTheme = localStorage.getItem('myfavapps-theme');
@@ -569,10 +888,28 @@
       applyTheme(next);
     });
 
-    // Keyboard shortcut '/' for search
+    // View switcher
+    const viewListBtn = document.getElementById('view-list');
+    const viewCardsBtn = document.getElementById('view-cards');
+
+    function applyView(v) {
+      state.view = v === 'cards' ? 'cards' : 'list';
+      localStorage.setItem('myfavapps-view', state.view);
+      viewListBtn.classList.toggle('active', state.view === 'list');
+      viewCardsBtn.classList.toggle('active', state.view === 'cards');
+      if (data) render();
+    }
+
+    viewListBtn.addEventListener('click', () => applyView('list'));
+    viewCardsBtn.addEventListener('click', () => applyView('cards'));
+
+    // Search + keyboard shortcuts (Cmd/Ctrl+K or '/')
     const searchInput = document.getElementById('search');
     document.addEventListener('keydown', (e) => {
-      if (e.key === '/' && document.activeElement !== searchInput) {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        searchInput.focus();
+      } else if (e.key === '/' && document.activeElement !== searchInput) {
         e.preventDefault();
         searchInput.focus();
       } else if (e.key === 'Escape' && document.activeElement === searchInput) {
@@ -585,16 +922,69 @@
       render();
     });
 
+    document.getElementById('clear-all').addEventListener('click', resetFilters);
+
+    function resetFilters() {
+      state.query = '';
+      state.category = 'all';
+      state.platform = 'all';
+      state.tag = 'all';
+      state.testing = 'all';
+      state.onlyTop = false;
+      searchInput.value = '';
+      syncUrl();
+      renderFilters();
+      render();
+    }
+
+    function hasActiveFilters() {
+      return Boolean(
+        state.query ||
+        state.category !== 'all' ||
+        state.platform !== 'all' ||
+        state.tag !== 'all' ||
+        state.testing !== 'all' ||
+        state.onlyTop
+      );
+    }
+
+    function readUrlState() {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('cat')) state.category = params.get('cat');
+      if (params.get('platform')) state.platform = params.get('platform');
+      if (params.get('tag')) state.tag = params.get('tag');
+      if (params.get('testing')) state.testing = params.get('testing');
+      if (params.get('top') === '1') state.onlyTop = true;
+      if (params.get('view')) state.view = params.get('view') === 'cards' ? 'cards' : 'list';
+      if (params.get('q')) {
+        state.query = params.get('q').toLowerCase();
+        searchInput.value = params.get('q');
+      }
+    }
+
+    function syncUrl() {
+      const params = new URLSearchParams();
+      if (state.category !== 'all') params.set('cat', state.category);
+      if (state.platform !== 'all') params.set('platform', state.platform);
+      if (state.tag !== 'all') params.set('tag', state.tag);
+      if (state.testing !== 'all') params.set('testing', state.testing);
+      if (state.onlyTop) params.set('top', '1');
+      if (state.query) params.set('q', state.query);
+      const qs = params.toString();
+      const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+      window.history.replaceState(null, '', nextUrl);
+    }
+
     function getDomain(url) {
       try {
-        return new URL(url).hostname;
+        return new URL(url).hostname.replace(/^www\./, '');
       } catch {
         return '';
       }
     }
 
     function escapeHtml(str) {
-      return str
+      return String(str)
         .replace(/&/g, '&amp;')
         .replace(/</g, '&lt;')
         .replace(/>/g, '&gt;')
@@ -603,40 +993,94 @@
 
     function renderFilters() {
       const catEl = document.getElementById('category-filters');
+      const statusEl = document.getElementById('status-filters');
       const platEl = document.getElementById('platform-filters');
+      const tagEl = document.getElementById('tag-filters');
 
       const catCounts = {};
       data.apps.forEach(a => {
         catCounts[a.category] = (catCounts[a.category] || 0) + 1;
       });
 
-      catEl.innerHTML = `<span class="filter-label">Kategoria</span>` +
-        `<button class="pill ${state.category === 'all' ? 'active' : ''}" data-cat="all">Wszystkie <span class="count">${data.apps.length}</span></button>` +
+      catEl.innerHTML =
+        `<button class="cat-btn ${state.category === 'all' ? 'active' : ''}" data-cat="all">
+          <span class="cat-btn-left"><span>📂</span><span class="cat-btn-label">Wszystkie</span></span>
+          <span class="cat-count">${data.apps.length}</span>
+        </button>` +
         data.categories.map(c =>
-          `<button class="pill ${state.category === c.id ? 'active' : ''}" data-cat="${c.id}">${c.icon} ${escapeHtml(c.name)} <span class="count">${catCounts[c.id] || 0}</span></button>`
+          `<button class="cat-btn ${state.category === c.id ? 'active' : ''}" data-cat="${c.id}">
+            <span class="cat-btn-left"><span>${c.icon}</span><span class="cat-btn-label">${escapeHtml(c.name)}</span></span>
+            <span class="cat-count">${catCounts[c.id] || 0}</span>
+          </button>`
         ).join('');
+
+      const topCount = data.apps.filter(a => a.top).length;
+      const testingCount = data.apps.filter(a => a.status === 'testing').length;
+
+      statusEl.innerHTML =
+        (topCount > 0 ? `<button class="chip ${state.onlyTop ? 'active' : ''}" data-top="toggle">⭐ Tylko Top (${topCount})</button>` : '') +
+        `<button class="chip ${state.testing === 'hide' ? 'active' : ''}" data-testing="hide">✅ Bez testowych</button>` +
+        (testingCount > 0 ? `<button class="chip ${state.testing === 'only' ? 'active' : ''}" data-testing="only">🧪 Tylko w testach (${testingCount})</button>` : '');
 
       const platforms = ['macOS', 'Windows', 'Linux', 'iOS', 'Android', 'Web'].filter(p =>
-        data.apps.some(a => a.platforms.includes(p))
+        data.apps.some(a => (a.platforms || []).includes(p))
       );
 
-      platEl.innerHTML = `<span class="filter-label">Platforma</span>` +
-        `<button class="pill ${state.platform === 'all' ? 'active' : ''}" data-plat="all">Wszystkie</button>` +
-        platforms.map(p =>
-          `<button class="pill ${state.platform === p ? 'active' : ''}" data-plat="${p}">${PLATFORM_ICONS[p] || ''} ${p}</button>`
-        ).join('');
+      platEl.innerHTML = platforms.map(p =>
+        `<button class="chip ${state.platform === p ? 'active' : ''}" data-plat="${p}">${PLATFORM_ICONS[p] || ''} ${p}</button>`
+      ).join('');
 
-      catEl.querySelectorAll('.pill').forEach(btn => {
+      const tags = ['Open Source', 'Darmowe', 'Freemium', 'Płatne'].filter(t =>
+        data.apps.some(a => (a.tags || []).includes(t))
+      );
+
+      tagEl.innerHTML = tags.map(t =>
+        `<button class="chip ${state.tag === t ? 'active' : ''}" data-tag="${t}">${TAG_ICONS[t] || ''} ${t}</button>`
+      ).join('');
+
+      catEl.querySelectorAll('[data-cat]').forEach(btn => {
         btn.addEventListener('click', () => {
           state.category = btn.dataset.cat;
+          syncUrl();
           renderFilters();
           render();
         });
       });
 
-      platEl.querySelectorAll('.pill').forEach(btn => {
+      statusEl.querySelectorAll('[data-top]').forEach(btn => {
         btn.addEventListener('click', () => {
-          state.platform = btn.dataset.plat;
+          state.onlyTop = !state.onlyTop;
+          syncUrl();
+          renderFilters();
+          render();
+        });
+      });
+
+      statusEl.querySelectorAll('[data-testing]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const val = btn.dataset.testing;
+          state.testing = state.testing === val ? 'all' : val;
+          syncUrl();
+          renderFilters();
+          render();
+        });
+      });
+
+      platEl.querySelectorAll('[data-plat]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const val = btn.dataset.plat;
+          state.platform = state.platform === val ? 'all' : val;
+          syncUrl();
+          renderFilters();
+          render();
+        });
+      });
+
+      tagEl.querySelectorAll('[data-tag]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const val = btn.dataset.tag;
+          state.tag = state.tag === val ? 'all' : val;
+          syncUrl();
           renderFilters();
           render();
         });
@@ -645,42 +1089,94 @@
 
     function matches(app) {
       if (state.category !== 'all' && app.category !== state.category) return false;
-      if (state.platform !== 'all' && !app.platforms.includes(state.platform)) return false;
+      if (state.platform !== 'all' && !(app.platforms || []).includes(state.platform)) return false;
+      if (state.tag !== 'all' && !(app.tags || []).includes(state.tag)) return false;
+      if (state.onlyTop && !app.top) return false;
+      if (state.testing === 'hide' && app.status === 'testing') return false;
+      if (state.testing === 'only' && app.status !== 'testing') return false;
       if (state.query) {
-        const hay = [app.name, app.description, ...app.platforms, ...app.tags].join(' ').toLowerCase();
+        const hay = [
+          app.name,
+          app.description,
+          app.note || '',
+          ...(app.platforms || []),
+          ...(app.tags || [])
+        ].join(' ').toLowerCase();
         if (!hay.includes(state.query)) return false;
       }
       return true;
     }
 
-    function cardHtml(app) {
-      const domain = getDomain(app.url);
-      const initial = escapeHtml(app.name.charAt(0).toUpperCase());
-      const faviconUrl = domain ? `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=64` : '';
+    function renderBadges(app) {
+      const topBadge = app.top ? `<span class="tag top">⭐ Top</span>` : '';
+      const testBadge = app.status === 'testing' ? `<span class="tag testing">🧪 W testach</span>` : '';
+      return topBadge + testBadge;
+    }
 
-      const platformTags = app.platforms.map(p =>
+    function renderTags(app) {
+      const platformTags = (app.platforms || []).map(p =>
         `<span class="tag">${PLATFORM_ICONS[p] || ''} ${escapeHtml(p)}</span>`
       ).join('');
-
-      const modelTags = app.tags.map(t => {
+      const modelTags = (app.tags || []).map(t => {
         const cls = TAG_CLASSES[t] || '';
         const ico = TAG_ICONS[t] || '';
         return `<span class="tag ${cls}">${ico} ${escapeHtml(t)}</span>`;
       }).join('');
+      return platformTags + modelTags;
+    }
 
+    function faviconHtml(app) {
+      const domain = getDomain(app.url);
+      const initial = escapeHtml(app.name.charAt(0).toUpperCase());
+      const faviconUrl = domain ? `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=64` : '';
+      return `<div class="favicon">${
+        faviconUrl
+          ? `<img src="${faviconUrl}" alt="" loading="lazy" onerror="this.remove(); this.parentElement.textContent='${initial}';">`
+          : initial
+      }</div>`;
+    }
+
+    function rowHtml(app) {
+      const domain = getDomain(app.url);
+      return `
+        <a class="row" href="${escapeHtml(app.url)}" target="_blank" rel="noopener noreferrer">
+          <div class="row-main">
+            ${faviconHtml(app)}
+            <div class="row-text">
+              <div class="row-title-line">
+                <span class="app-name">${escapeHtml(app.name)}</span>
+                ${renderBadges(app)}
+                ${domain ? `<span class="app-domain">${escapeHtml(domain)}</span>` : ''}
+              </div>
+              <p class="app-desc">${escapeHtml(app.description)}</p>
+              ${app.note ? `<span class="app-note">${escapeHtml(app.note)}</span>` : ''}
+            </div>
+          </div>
+          <div class="row-right">
+            <div class="tags">${renderTags(app)}</div>
+            <span class="arrow">↗</span>
+          </div>
+        </a>
+      `;
+    }
+
+    function cardHtml(app) {
+      const domain = getDomain(app.url);
       return `
         <a class="card" href="${escapeHtml(app.url)}" target="_blank" rel="noopener noreferrer">
           <div class="card-top">
-            <div class="favicon-box">
-              ${faviconUrl ? `<img src="${faviconUrl}" alt="" loading="lazy" onerror="this.remove(); this.parentElement.textContent='${initial}';">` : initial}
-            </div>
-            <div class="card-title-wrap">
-              <span class="card-title">${escapeHtml(app.name)}</span>
-              <span class="card-arrow">↗</span>
+            ${faviconHtml(app)}
+            <div class="card-head-text">
+              <div class="card-title-row">
+                <span class="app-name">${escapeHtml(app.name)}</span>
+                <span class="arrow">↗</span>
+              </div>
+              ${domain ? `<div class="app-domain">${escapeHtml(domain)}</div>` : ''}
             </div>
           </div>
-          <p class="card-desc">${escapeHtml(app.description)}</p>
-          <div class="card-tags">${platformTags}${modelTags}</div>
+          <p class="app-desc">${escapeHtml(app.description)}</p>
+          ${app.note ? `<span class="app-note">${escapeHtml(app.note)}</span>` : ''}
+          <div class="tags">${renderBadges(app)}${renderTags(app)}</div>
         </a>
       `;
     }
@@ -688,25 +1184,20 @@
     function render() {
       const main = document.getElementById('app-list');
       const stats = document.getElementById('stats');
+      const clearBtn = document.getElementById('clear-all');
       const filtered = data.apps.filter(matches);
 
-      stats.textContent = `${filtered.length} z ${data.apps.length}`;
+      stats.textContent = `Wyświetlono ${filtered.length} z ${data.apps.length}`;
+      clearBtn.hidden = !hasActiveFilters();
 
       if (filtered.length === 0) {
         main.innerHTML = `
           <div class="empty">
             <p>Brak pozycji pasujących do wybranych filtrów.</p>
-            <button class="reset-btn" id="reset-filters" type="button">Wyczyść filtry</button>
+            <button class="reset-btn" id="reset-empty" type="button">Wyczyść filtry</button>
           </div>
         `;
-        document.getElementById('reset-filters').addEventListener('click', () => {
-          state.query = '';
-          state.category = 'all';
-          state.platform = 'all';
-          searchInput.value = '';
-          renderFilters();
-          render();
-        });
+        document.getElementById('reset-empty').addEventListener('click', resetFilters);
         return;
       }
 
@@ -717,28 +1208,32 @@
       main.innerHTML = categoriesToShow.map(cat => {
         const items = filtered.filter(a => a.category === cat.id);
         if (items.length === 0) return '';
+        const body = state.view === 'cards'
+          ? `<div class="grid">${items.map(cardHtml).join('')}</div>`
+          : `<div class="list-box">${items.map(rowHtml).join('')}</div>`;
         return `
           <section class="category-section">
             <div class="category-header">
               <span>${cat.icon}</span>
               <h2>${escapeHtml(cat.name)}</h2>
-              <span class="category-count">${items.length}</span>
+              <span class="category-badge">${items.length}</span>
             </div>
-            <div class="grid">
-              ${items.map(cardHtml).join('')}
-            </div>
+            ${body}
           </section>
         `;
       }).join('');
     }
 
     async function init() {
+      readUrlState();
+      applyView(state.view);
       try {
         const res = await fetch('apps.json');
         if (!res.ok) throw new Error('HTTP ' + res.status);
         data = await res.json();
         document.getElementById('site-title').textContent = data.title || 'MyFavApps';
         document.getElementById('site-intro').textContent = data.intro || '';
+        document.getElementById('total-count').textContent = data.apps.length;
         if (data.repoUrl) {
           document.getElementById('repo-link').href = data.repoUrl;
         }

@@ -6,6 +6,9 @@
     { "id": "ai", "name": "AI", "icon": "🧠" },
     { "id": "editors", "name": "Edytory tekstu i kodu", "icon": "📝" },
     { "id": "productivity", "name": "Produktywność i organizacja", "icon": "📅" },
+    { "id": "files_network", "name": "Pliki, sieć i zdalny dostęp", "icon": "📡" },
+    { "id": "browsers", "name": "Przeglądarki i internet", "icon": "🌐" },
+    { "id": "security", "name": "Bezpieczeństwo i hasła", "icon": "🔐" },
     { "id": "system", "name": "Narzędzia systemowe i pakiety", "icon": "🛠️" }
   ],
   "apps": [
@@ -42,12 +45,52 @@
       "tags": ["Darmowe", "Open Source"]
     },
     {
+      "name": "Nextpad++",
+      "url": "https://nextpad.org/",
+      "description": "Natywny port Notepad++ na macOS z podświetlaniem składni i wyszukiwaniem z wyrażeniami regularnymi.",
+      "category": "editors",
+      "platforms": ["macOS"],
+      "tags": ["Darmowe", "Open Source"]
+    },
+    {
       "name": "Itsycal",
       "url": "https://www.mowglii.com/itsycal/",
       "description": "Mały kalendarz w pasku menu macOS, zsynchronizowany z systemowym Kalendarzem.",
       "category": "productivity",
       "platforms": ["macOS"],
       "tags": ["Darmowe", "Open Source"]
+    },
+    {
+      "name": "Shottr",
+      "url": "https://shottr.cc/",
+      "description": "Szybkie narzędzie do zrzutów ekranu z przewijaniem, adnotacjami, zamazywaniem danych i OCR.",
+      "category": "productivity",
+      "platforms": ["macOS"],
+      "tags": ["Freemium"]
+    },
+    {
+      "name": "LocalSend",
+      "url": "https://localsend.org/",
+      "description": "Przesyłanie plików i tekstu między urządzeniami w sieci lokalnej bez chmury i konta.",
+      "category": "files_network",
+      "platforms": ["macOS", "Windows", "Linux", "iOS", "Android"],
+      "tags": ["Darmowe", "Open Source"]
+    },
+    {
+      "name": "OpenMTP",
+      "url": "https://github.com/ganeshrvel/openmtp",
+      "description": "Przesyłanie plików między macOS a telefonami z Androidem przez kabel USB.",
+      "category": "files_network",
+      "platforms": ["macOS"],
+      "tags": ["Darmowe", "Open Source"]
+    },
+    {
+      "name": "Windows App",
+      "url": "https://learn.microsoft.com/en-us/windows-app/overview",
+      "description": "Oficjalny klient Microsoftu do łączenia się ze zdalnym pulpitem Windows (następca Microsoft Remote Desktop).",
+      "category": "files_network",
+      "platforms": ["macOS", "Windows", "iOS", "Android", "Web"],
+      "tags": ["Darmowe"]
     },
     {
       "name": "Homebrew",
@@ -64,6 +107,115 @@
       "category": "system",
       "platforms": ["macOS"],
       "tags": ["Darmowe", "Open Source"]
+    },
+    {
+      "name": "MonitorControl",
+      "url": "https://monitorcontrol.app/",
+      "description": "Sterowanie jasnością i głośnością zewnętrznych monitorów klawiszami klawiatury Mac.",
+      "category": "system",
+      "platforms": ["macOS"],
+      "tags": ["Darmowe", "Open Source"]
+    },
+    {
+      "name": "Hidden Bar",
+      "url": "https://github.com/consolelabs/hidden",
+      "description": "Ukrywanie i porządkowanie ikon w pasku menu macOS.",
+      "category": "system",
+      "platforms": ["macOS"],
+      "tags": ["Darmowe", "Open Source"]
+    },
+    {
+      "name": "LinearMouse",
+      "url": "https://linearmouse.app/",
+      "description": "Niezależne ustawienia kierunku przewijania, przyspieszenia i przycisków dla myszy oraz gładzika.",
+      "category": "system",
+      "platforms": ["macOS"],
+      "tags": ["Darmowe", "Open Source"]
+    },
+    {
+      "name": "macUSB",
+      "url": "https://www.macusb.app/",
+      "description": "Tworzenie bootowalnych pendrive'ów z instalatorami systemów bezpośrednio z macOS.",
+      "category": "system",
+      "platforms": ["macOS"],
+      "tags": ["Darmowe", "Open Source"]
+    },
+    {
+      "name": "Stats",
+      "url": "https://github.com/exelban/stats",
+      "description": "Monitorowanie obciążenia CPU, RAM, dysku, sieci i baterii w pasku menu macOS.",
+      "category": "system",
+      "platforms": ["macOS"],
+      "tags": ["Darmowe", "Open Source"]
+    },
+    {
+      "name": "Vorssaint",
+      "url": "https://vorssaint.com/",
+      "description": "Modułowy zestaw narzędzi i monitor systemu w pasku menu macOS (CPU, temperatury, mikser audio, okna).",
+      "category": "system",
+      "platforms": ["macOS"],
+      "tags": ["Darmowe", "Open Source"],
+      "status": "testing",
+      "note": "Kandydat na zamiennik Stats"
+    },
+    {
+      "name": "Purge",
+      "url": "https://github.com/jithin-sabu/purge-app",
+      "description": "Lekkie narzędzie do czyszczenia pamięci podręcznej i zwalniania miejsca na dysku macOS.",
+      "category": "system",
+      "platforms": ["macOS"],
+      "tags": ["Darmowe", "Open Source"],
+      "status": "testing"
+    },
+    {
+      "name": "PureMac",
+      "url": "https://github.com/momenbasel/PureMac",
+      "description": "Czyszczenie pamięci podręcznej i dokładne odinstalowywanie aplikacji na macOS bez telemetrii.",
+      "category": "system",
+      "platforms": ["macOS"],
+      "tags": ["Darmowe", "Open Source"],
+      "status": "testing"
+    },
+    {
+      "name": "Mole CLI",
+      "url": "https://github.com/tw93/Mole",
+      "description": "Narzędzie terminalowe do czyszczenia systemu, odinstalowywania aplikacji, analizy dysku i podglądu obciążenia.",
+      "category": "system",
+      "platforms": ["macOS", "Linux"],
+      "tags": ["Darmowe", "Open Source"]
+    },
+    {
+      "name": "WhatCable",
+      "url": "https://www.whatcable.uk/",
+      "description": "Aplikacja w pasku menu macOS odczytująca parametry podłączonych kabli USB-C (prędkość transferu, moc ładowania, standard USB/Thunderbolt).",
+      "category": "system",
+      "platforms": ["macOS"],
+      "tags": ["Freemium"]
+    },
+    {
+      "name": "Amphetamine",
+      "url": "https://apps.apple.com/app/amphetamine/id937984704",
+      "description": "Aplikacja w pasku menu macOS blokująca usypianie komputera i wygaszanie ekranu, z obsługą reguł i harmonogramów.",
+      "category": "system",
+      "platforms": ["macOS"],
+      "tags": ["Darmowe"]
+    },
+    {
+      "name": "Search",
+      "url": "https://searchbrowser.app/",
+      "description": "Lekka, minimalistyczna przeglądarka oparta na WebKit z wbudowanym blokerem reklam, trybem czytania i synchronizacją przez iCloud.",
+      "category": "browsers",
+      "platforms": ["macOS"],
+      "tags": ["Darmowe", "Open Source"],
+      "status": "testing"
+    },
+    {
+      "name": "PanicVault",
+      "url": "https://www.panicvault.org/",
+      "description": "Natywny menedżer haseł offline dla macOS i iOS oparty na otwartym formacie KeePass (.kdbx), z jednorazową płatnością bez subskrypcji.",
+      "category": "security",
+      "platforms": ["macOS", "iOS"],
+      "tags": ["Płatne"]
     }
   ]
 }
