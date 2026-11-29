@@ -36,11 +36,15 @@ def github_slug(text: str) -> str:
 def format_app(app: dict) -> str:
     name = app["name"]
     url = app.get("url", "").strip()
+    github = app.get("github", "").strip()
     desc = app.get("description", "").strip()
     note = app.get("note", "").strip()
 
     title = f"**[{name}]({url})**" if url else f"**{name}**"
-    title_line = f"- {title}"
+    gh_icon = ""
+    if github and github != url:
+        gh_icon = f' <a href="{github}" title="Repozytorium GitHub"><img src="https://cdn.simpleicons.org/github/6e7681" width="13" height="13" alt="GitHub"></a>'
+    title_line = f"- {title}{gh_icon}"
 
     desc_line = f"{desc} *({note})*" if note else desc
 

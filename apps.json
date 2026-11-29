@@ -47,7 +47,8 @@
   "apps": [
     {
       "name": "T3 Code",
-      "url": "https://github.com/pingdotgg/t3code",
+      "url": "https://t3.codes/",
+      "github": "https://github.com/pingdotgg/t3code",
       "description": "Panel do zarządzania agentami kodującymi (np. Claude Code, Codex) z obsługą osobnych worktree Gita.",
       "category": "ai",
       "platforms": [
@@ -67,6 +68,7 @@
     {
       "name": "miodkuj",
       "url": "https://github.com/bartekpucek/miodkuj",
+      "github": "https://github.com/bartekpucek/miodkuj",
       "description": "Skill AI do redagowania polskich tekstów. Usuwa chatowy styl, kalki i żargon bez zmiany sensu.",
       "category": "ai",
       "platforms": [],
@@ -79,6 +81,7 @@
     {
       "name": "humanizer",
       "url": "https://github.com/blader/humanizer",
+      "github": "https://github.com/blader/humanizer",
       "description": "Skill AI do usuwania typowych nawyków modeli językowych, oparty na przewodniku Wikipedii \"Signs of AI writing\".",
       "category": "ai",
       "platforms": [],
@@ -91,6 +94,7 @@
     {
       "name": "Notepad++",
       "url": "https://notepad-plus-plus.org/",
+      "github": "https://github.com/notepad-plus-plus/notepad-plus-plus",
       "description": "Lekki edytor tekstu i kodu z zakładkami, podświetlaniem składni i obsługą wyrażeń regularnych.",
       "category": "editors",
       "platforms": [
@@ -105,6 +109,7 @@
     {
       "name": "NotepadNext",
       "url": "https://github.com/dail8859/NotepadNext",
+      "github": "https://github.com/dail8859/NotepadNext",
       "description": "Wieloplatformowy edytor tekstu i kodu wzorowany na Notepad++, z zakładkami, podświetlaniem składni i obsługą wyrażeń regularnych.",
       "category": "editors",
       "platforms": [
@@ -120,6 +125,7 @@
     {
       "name": "Visual Studio Code",
       "url": "https://code.visualstudio.com/",
+      "github": "https://github.com/microsoft/vscode",
       "description": "Rozbudowany edytor kodu Microsoftu z wbudowanym terminalem, integracją z Gitem i ogromną bazą rozszerzeń.",
       "category": "editors",
       "platforms": [
@@ -135,6 +141,7 @@
     {
       "name": "Itsycal",
       "url": "https://www.mowglii.com/itsycal/",
+      "github": "https://github.com/sfsam/Itsycal",
       "description": "Mały kalendarz w pasku menu macOS, zsynchronizowany z systemowym Kalendarzem.",
       "category": "productivity",
       "platforms": [
@@ -162,6 +169,7 @@
     {
       "name": "LocalSend",
       "url": "https://localsend.org/",
+      "github": "https://github.com/localsend/localsend",
       "description": "Przesyłanie plików i tekstu między urządzeniami w sieci lokalnej bez chmury i konta.",
       "category": "files_network",
       "platforms": [
@@ -178,7 +186,8 @@
     },
     {
       "name": "OpenMTP",
-      "url": "https://github.com/ganeshrvel/openmtp",
+      "url": "https://openmtp.ganeshrvel.com/",
+      "github": "https://github.com/ganeshrvel/openmtp",
       "description": "Przesyłanie plików między macOS a telefonami z Androidem przez kabel USB.",
       "category": "files_network",
       "platforms": [
@@ -223,6 +232,7 @@
     {
       "name": "Homebrew",
       "url": "https://brew.sh/",
+      "github": "https://github.com/Homebrew/brew",
       "description": "Menedżer pakietów do instalowania i aktualizacji programów z terminala.",
       "category": "system",
       "platforms": [
@@ -237,7 +247,8 @@
     },
     {
       "name": "CaskHub",
-      "url": "https://github.com/alielsokary/CaskHub",
+      "url": "https://caskhub.app/",
+      "github": "https://github.com/alielsokary/CaskHub",
       "description": "Graficzna nakładka w stylu App Store na Homebrew Casks z obsługą Brewfile.",
       "category": "system",
       "platforms": [
@@ -252,6 +263,7 @@
     {
       "name": "MonitorControl",
       "url": "https://monitorcontrol.app/",
+      "github": "https://github.com/MonitorControl/MonitorControl",
       "description": "Sterowanie jasnością i głośnością zewnętrznych monitorów klawiszami klawiatury Mac.",
       "category": "system",
       "platforms": [
@@ -265,6 +277,7 @@
     {
       "name": "Hidden Bar",
       "url": "https://github.com/consolelabs/hidden",
+      "github": "https://github.com/consolelabs/hidden",
       "description": "Ukrywanie i porządkowanie ikon w pasku menu macOS.",
       "category": "system",
       "platforms": [
@@ -278,6 +291,7 @@
     {
       "name": "LinearMouse",
       "url": "https://linearmouse.app/",
+      "github": "https://github.com/linearmouse/linearmouse",
       "description": "Niezależne ustawienia kierunku przewijania, przyspieszenia i przycisków dla myszy oraz gładzika.",
       "category": "system",
       "platforms": [
@@ -292,6 +306,7 @@
     {
       "name": "macUSB",
       "url": "https://www.macusb.app/",
+      "github": "https://github.com/Kruszoneq/macUSB",
       "description": "Tworzenie bootowalnych pendrive'ów z instalatorami systemów bezpośrednio z macOS.",
       "category": "system",
       "platforms": [
@@ -305,6 +320,7 @@
     {
       "name": "Stats",
       "url": "https://github.com/exelban/stats",
+      "github": "https://github.com/exelban/stats",
       "description": "Monitorowanie obciążenia CPU, RAM, dysku, sieci i baterii w pasku menu macOS.",
       "category": "system",
       "platforms": [
@@ -319,6 +335,7 @@
     {
       "name": "Vorssaint",
       "url": "https://vorssaint.com/",
+      "github": "https://github.com/vorssaint/vorssaint-utils",
       "description": "Modułowy zestaw narzędzi i monitor systemu w pasku menu macOS (CPU, temperatury, mikser audio, okna).",
       "category": "system",
       "platforms": [
@@ -333,7 +350,8 @@
     },
     {
       "name": "Purge",
-      "url": "https://github.com/jithin-sabu/purge-app",
+      "url": "https://purgemac.com/",
+      "github": "https://github.com/jithin-sabu/purge-app",
       "description": "Lekkie narzędzie do czyszczenia pamięci podręcznej i zwalniania miejsca na dysku macOS.",
       "category": "system",
       "platforms": [
@@ -348,6 +366,7 @@
     {
       "name": "PureMac",
       "url": "https://github.com/momenbasel/PureMac",
+      "github": "https://github.com/momenbasel/PureMac",
       "description": "Czyszczenie pamięci podręcznej i dokładne odinstalowywanie aplikacji na macOS bez telemetrii.",
       "category": "system",
       "platforms": [
@@ -362,6 +381,7 @@
     {
       "name": "Mole CLI",
       "url": "https://github.com/tw93/Mole",
+      "github": "https://github.com/tw93/Mole",
       "description": "Narzędzie terminalowe do czyszczenia systemu, odinstalowywania aplikacji, analizy dysku i podglądu obciążenia.",
       "category": "system",
       "platforms": [
@@ -400,6 +420,7 @@
     {
       "name": "Search",
       "url": "https://searchbrowser.app/",
+      "github": "https://github.com/driceroland/Search",
       "description": "Lekka, minimalistyczna przeglądarka oparta na WebKit z wbudowanym blokerem reklam, trybem czytania i synchronizacją przez iCloud.",
       "category": "browsers",
       "platforms": [
@@ -414,6 +435,7 @@
     {
       "name": "KeePassium",
       "url": "https://keepassium.com/",
+      "github": "https://github.com/keepassium/KeePassium",
       "description": "Otwartoźródłowy klient KeePass (.kdbx) dla iOS i macOS ze wsparciem dla YubiKey, Face ID i synchronizacji przez własną chmurę.",
       "category": "security",
       "platforms": [
@@ -428,6 +450,7 @@
     {
       "name": "KeePassXC",
       "url": "https://keepassxc.org/",
+      "github": "https://github.com/keepassxreboot/keepassxc",
       "description": "Wieloplatformowy, otwartoźródłowy menedżer haseł offline (format .kdbx) ze wsparciem dla YubiKey i rozszerzeń przeglądarek.",
       "category": "security",
       "platforms": [
@@ -458,6 +481,7 @@
     {
       "name": "OBS Studio",
       "url": "https://obsproject.com/",
+      "github": "https://github.com/obsproject/obs-studio",
       "description": "Program do nagrywania ekranu i transmisji na żywo z obsługą scen, źródeł audio/wideo i wtyczek.",
       "category": "media",
       "platforms": [
@@ -473,6 +497,7 @@
     {
       "name": "VLC",
       "url": "https://www.videolan.org/vlc/",
+      "github": "https://github.com/videolan/vlc",
       "description": "Uniwersalny odtwarzacz wideo i audio obsługujący niemal każdy format bez instalowania dodatkowych kodeków.",
       "category": "media",
       "platforms": [
@@ -490,6 +515,7 @@
     {
       "name": "IINA",
       "url": "https://iina.io/",
+      "github": "https://github.com/iina/iina",
       "description": "Nowoczesny, natywny odtwarzacz wideo dla macOS oparty na silniku mpv, z obsługą gestów i trybu obraz w obrazie.",
       "category": "media",
       "platforms": [
