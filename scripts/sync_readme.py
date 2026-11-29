@@ -40,7 +40,7 @@ def format_app(app: dict) -> str:
     desc = app.get("description", "").strip()
     note = app.get("note", "").strip()
 
-    title = f"**[{name}]({url})**" if url else f"**{name}**"
+    title = f"**{name}**"
     icons = []
     if url and url != github:
         icons.append(
