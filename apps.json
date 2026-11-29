@@ -8,6 +8,7 @@
     { "id": "productivity", "name": "Produktywność i organizacja", "icon": "📅" },
     { "id": "files_network", "name": "Pliki, sieć i zdalny dostęp", "icon": "📡" },
     { "id": "browsers", "name": "Przeglądarki i internet", "icon": "🌐" },
+    { "id": "media", "name": "Media i wideo", "icon": "🎬" },
     { "id": "security", "name": "Bezpieczeństwo i hasła", "icon": "🔐" },
     { "id": "system", "name": "Narzędzia systemowe i pakiety", "icon": "🛠️" }
   ],
@@ -53,6 +54,14 @@
       "tags": ["Darmowe", "Open Source"]
     },
     {
+      "name": "Visual Studio Code",
+      "url": "https://code.visualstudio.com/",
+      "description": "Rozbudowany edytor kodu Microsoftu z wbudowanym terminalem, integracją z Gitem i ogromną bazą rozszerzeń.",
+      "category": "editors",
+      "platforms": ["macOS", "Windows", "Linux", "Web"],
+      "tags": ["Darmowe"]
+    },
+    {
       "name": "Itsycal",
       "url": "https://www.mowglii.com/itsycal/",
       "description": "Mały kalendarz w pasku menu macOS, zsynchronizowany z systemowym Kalendarzem.",
@@ -91,6 +100,14 @@
       "category": "files_network",
       "platforms": ["macOS", "Windows", "iOS", "Android", "Web"],
       "tags": ["Darmowe"]
+    },
+    {
+      "name": "FileZilla Client",
+      "url": "https://filezilla-project.org/",
+      "description": "Klient FTP, FTPS i SFTP do przesyłania plików na serwery i zarządzania połączeniami.",
+      "category": "files_network",
+      "platforms": ["macOS", "Windows", "Linux"],
+      "tags": ["Darmowe", "Open Source"]
     },
     {
       "name": "Homebrew",
@@ -218,6 +235,14 @@
       "tags": ["Freemium", "Open Source"]
     },
     {
+      "name": "KeePassXC",
+      "url": "https://keepassxc.org/",
+      "description": "Wieloplatformowy, otwartoźródłowy menedżer haseł offline (format .kdbx) ze wsparciem dla YubiKey i rozszerzeń przeglądarek.",
+      "category": "security",
+      "platforms": ["macOS", "Windows", "Linux"],
+      "tags": ["Darmowe", "Open Source"]
+    },
+    {
       "name": "PanicVault",
       "url": "https://www.panicvault.org/",
       "description": "Natywny menedżer haseł offline dla macOS i iOS oparty na otwartym formacie KeePass (.kdbx), z jednorazową płatnością bez subskrypcji.",
@@ -225,6 +250,30 @@
       "platforms": ["macOS", "iOS"],
       "tags": ["Płatne"],
       "status": "watching"
+    },
+    {
+      "name": "OBS Studio",
+      "url": "https://obsproject.com/",
+      "description": "Program do nagrywania ekranu i transmisji na żywo z obsługą scen, źródeł audio/wideo i wtyczek.",
+      "category": "media",
+      "platforms": ["macOS", "Windows", "Linux"],
+      "tags": ["Darmowe", "Open Source"]
+    },
+    {
+      "name": "VLC",
+      "url": "https://www.videolan.org/vlc/",
+      "description": "Uniwersalny odtwarzacz wideo i audio obsługujący niemal każdy format bez instalowania dodatkowych kodeków.",
+      "category": "media",
+      "platforms": ["macOS", "Windows", "Linux", "iOS", "Android"],
+      "tags": ["Darmowe", "Open Source"]
+    },
+    {
+      "name": "IINA",
+      "url": "https://iina.io/",
+      "description": "Nowoczesny, natywny odtwarzacz wideo dla macOS oparty na silniku mpv, z obsługą gestów i trybu obraz w obrazie.",
+      "category": "media",
+      "platforms": ["macOS"],
+      "tags": ["Darmowe", "Open Source"]
     }
   ]
 }

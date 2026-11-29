@@ -3,7 +3,7 @@
 
 [![License: CC0-1.0](https://img.shields.io/badge/Licencja-CC0_1.0-lightgrey.svg?style=flat-square)](LICENSE)
 [![GitHub Pages](https://img.shields.io/badge/Strona-miclow86.github.io%2FMyFavApps-2563eb?style=flat-square)](https://miclow86.github.io/MyFavApps/)
-![Pozycje](https://img.shields.io/badge/Pozycje-26-blue?style=flat-square)
+![Pozycje](https://img.shields.io/badge/Pozycje-32-blue?style=flat-square)
 ![Platformy](https://img.shields.io/badge/Platformy-macOS_%7C_Windows_%7C_iOS_%7C_Android_%7C_Web-informational?style=flat-square)
 
 <!-- Miejsce na własny wstęp (edytuj pole "intro" w apps.json) -->
@@ -18,6 +18,7 @@
 - [📅 Produktywność i organizacja](#produktywność-i-organizacja)
 - [📡 Pliki, sieć i zdalny dostęp](#pliki-sieć-i-zdalny-dostęp)
 - [🌐 Przeglądarki i internet](#przeglądarki-i-internet)
+- [🎬 Media i wideo](#media-i-wideo)
 - [🔐 Bezpieczeństwo i hasła](#bezpieczeństwo-i-hasła)
 - [🛠️ Narzędzia systemowe i pakiety](#narzędzia-systemowe-i-pakiety)
 - [📄 Licencja](#licencja)
@@ -50,6 +51,7 @@
 
 - **[Notepad++](https://notepad-plus-plus.org/)** <sub>Lekki edytor tekstu i kodu z zakładkami, podświetlaniem składni i obsługą wyrażeń regularnych. `🪟 Windows` `🆓 Darmowe` `🔓 Open Source`</sub>
 - **[NotepadNext](https://github.com/dail8859/NotepadNext)** <sub>Wieloplatformowy edytor tekstu i kodu wzorowany na Notepad++, z zakładkami, podświetlaniem składni i obsługą wyrażeń regularnych. `🍎 macOS` `🪟 Windows` `🐧 Linux` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[Visual Studio Code](https://code.visualstudio.com/)** <sub>Rozbudowany edytor kodu Microsoftu z wbudowanym terminalem, integracją z Gitem i ogromną bazą rozszerzeń. `🍎 macOS` `🪟 Windows` `🐧 Linux` `🌐 Web` `🆓 Darmowe`</sub>
 
 ## 📅 Produktywność i organizacja
 
@@ -61,14 +63,22 @@
 - **[LocalSend](https://localsend.org/)** <sub>Przesyłanie plików i tekstu między urządzeniami w sieci lokalnej bez chmury i konta. `🍎 macOS` `🪟 Windows` `🐧 Linux` `📱 iOS` `🤖 Android` `🆓 Darmowe` `🔓 Open Source`</sub>
 - **[OpenMTP](https://github.com/ganeshrvel/openmtp)** <sub>Przesyłanie plików między macOS a telefonami z Androidem przez kabel USB. `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
 - **[Windows App](https://learn.microsoft.com/en-us/windows-app/overview)** <sub>Oficjalny klient Microsoftu do łączenia się ze zdalnym pulpitem Windows (następca Microsoft Remote Desktop). `🍎 macOS` `🪟 Windows` `📱 iOS` `🤖 Android` `🌐 Web` `🆓 Darmowe`</sub>
+- **[FileZilla Client](https://filezilla-project.org/)** <sub>Klient FTP, FTPS i SFTP do przesyłania plików na serwery i zarządzania połączeniami. `🍎 macOS` `🪟 Windows` `🐧 Linux` `🆓 Darmowe` `🔓 Open Source`</sub>
 
 ## 🌐 Przeglądarki i internet
 
 - **[Search](https://searchbrowser.app/)** <sub>Lekka, minimalistyczna przeglądarka oparta na WebKit z wbudowanym blokerem reklam, trybem czytania i synchronizacją przez iCloud. `🧪 W testach` `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
 
+## 🎬 Media i wideo
+
+- **[OBS Studio](https://obsproject.com/)** <sub>Program do nagrywania ekranu i transmisji na żywo z obsługą scen, źródeł audio/wideo i wtyczek. `🍎 macOS` `🪟 Windows` `🐧 Linux` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[VLC](https://www.videolan.org/vlc/)** <sub>Uniwersalny odtwarzacz wideo i audio obsługujący niemal każdy format bez instalowania dodatkowych kodeków. `🍎 macOS` `🪟 Windows` `🐧 Linux` `📱 iOS` `🤖 Android` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[IINA](https://iina.io/)** <sub>Nowoczesny, natywny odtwarzacz wideo dla macOS oparty na silniku mpv, z obsługą gestów i trybu obraz w obrazie. `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
+
 ## 🔐 Bezpieczeństwo i hasła
 
 - **[KeePassium](https://keepassium.com/)** <sub>Otwartoźródłowy klient KeePass (.kdbx) dla iOS i macOS ze wsparciem dla YubiKey, Face ID i synchronizacji przez własną chmurę. `🍎 macOS` `📱 iOS` `💎 Freemium` `🔓 Open Source`</sub>
+- **[KeePassXC](https://keepassxc.org/)** <sub>Wieloplatformowy, otwartoźródłowy menedżer haseł offline (format .kdbx) ze wsparciem dla YubiKey i rozszerzeń przeglądarek. `🍎 macOS` `🪟 Windows` `🐧 Linux` `🆓 Darmowe` `🔓 Open Source`</sub>
 - **[PanicVault](https://www.panicvault.org/)** <sub>Natywny menedżer haseł offline dla macOS i iOS oparty na otwartym formacie KeePass (.kdbx), z jednorazową płatnością bez subskrypcji. `👀 Obserwacja` `🍎 macOS` `📱 iOS` `💳 Płatne`</sub>
 
 ## 🛠️ Narzędzia systemowe i pakiety
