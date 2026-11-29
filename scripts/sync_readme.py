@@ -40,19 +40,17 @@ def format_app(app: dict) -> str:
     note = app.get("note", "").strip()
 
     title = f"**[{name}]({url})**" if url else f"**{name}**"
-    badges = []
-    if app.get("top"):
-        badges.append("`⭐ Top`")
-    if app.get("status") == "testing":
-        badges.append("`🧪 W testach`")
-    elif app.get("status") == "watching":
-        badges.append("`👀 Obserwacja`")
-
-    title_line = f"- {title}" + (" " + " ".join(badges) if badges else "")
+    title_line = f"- {title}"
 
     desc_line = f"{desc} *({note})*" if note else desc
 
     chips = []
+    if app.get("top"):
+        chips.append("`⭐ Top`")
+    if app.get("status") == "testing":
+        chips.append("`🧪 W testach`")
+    elif app.get("status") == "watching":
+        chips.append("`👀 Obserwacja`")
     for p in app.get("platforms", []):
         ico = PLATFORM_ICONS.get(p, "")
         chips.append(f"`{ico} {p}`" if ico else f"`{p}`")

@@ -84,18 +84,18 @@
 
 ## 🌐 Przeglądarki i internet
 
-- **[Search](https://searchbrowser.app/)** `🧪 W testach`<br>
+- **[Search](https://searchbrowser.app/)**<br>
   <sub>Lekka, minimalistyczna przeglądarka oparta na WebKit z wbudowanym blokerem reklam, trybem czytania i synchronizacją przez iCloud.</sub><br>
-  <sub>`🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
+  <sub>`🧪 W testach` `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
 
 ## 🔐 Bezpieczeństwo i hasła
 
 - **[KeePassium](https://keepassium.com/)**<br>
   <sub>Otwartoźródłowy klient KeePass (.kdbx) dla iOS i macOS ze wsparciem dla YubiKey, Face ID i synchronizacji przez własną chmurę.</sub><br>
   <sub>`🍎 macOS` `📱 iOS` `💎 Freemium` `🔓 Open Source`</sub>
-- **[PanicVault](https://www.panicvault.org/)** `👀 Obserwacja`<br>
+- **[PanicVault](https://www.panicvault.org/)**<br>
   <sub>Natywny menedżer haseł offline dla macOS i iOS oparty na otwartym formacie KeePass (.kdbx), z jednorazową płatnością bez subskrypcji.</sub><br>
-  <sub>`🍎 macOS` `📱 iOS` `💳 Płatne`</sub>
+  <sub>`👀 Obserwacja` `🍎 macOS` `📱 iOS` `💳 Płatne`</sub>
 
 ## 🛠️ Narzędzia systemowe i pakiety
 
@@ -120,15 +120,15 @@
 - **[Stats](https://github.com/exelban/stats)**<br>
   <sub>Monitorowanie obciążenia CPU, RAM, dysku, sieci i baterii w pasku menu macOS.</sub><br>
   <sub>`🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
-- **[Vorssaint](https://vorssaint.com/)** `🧪 W testach`<br>
+- **[Vorssaint](https://vorssaint.com/)**<br>
   <sub>Modułowy zestaw narzędzi i monitor systemu w pasku menu macOS (CPU, temperatury, mikser audio, okna). *(Kandydat na zamiennik Stats)*</sub><br>
-  <sub>`🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
-- **[Purge](https://github.com/jithin-sabu/purge-app)** `🧪 W testach`<br>
+  <sub>`🧪 W testach` `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[Purge](https://github.com/jithin-sabu/purge-app)**<br>
   <sub>Lekkie narzędzie do czyszczenia pamięci podręcznej i zwalniania miejsca na dysku macOS.</sub><br>
-  <sub>`🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
-- **[PureMac](https://github.com/momenbasel/PureMac)** `🧪 W testach`<br>
+  <sub>`🧪 W testach` `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[PureMac](https://github.com/momenbasel/PureMac)**<br>
   <sub>Czyszczenie pamięci podręcznej i dokładne odinstalowywanie aplikacji na macOS bez telemetrii.</sub><br>
-  <sub>`🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
+  <sub>`🧪 W testach` `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
 - **[Mole CLI](https://github.com/tw93/Mole)**<br>
   <sub>Narzędzie terminalowe do czyszczenia systemu, odinstalowywania aplikacji, analizy dysku i podglądu obciążenia.</sub><br>
   <sub>`🍎 macOS` `🐧 Linux` `🆓 Darmowe` `🔓 Open Source`</sub>
