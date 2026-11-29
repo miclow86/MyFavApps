@@ -3,14 +3,46 @@
   "intro": "Prywatna, na bieżąco uzupełniana lista ulubionych aplikacji, stron WWW, narzędzi i skilli AI, podzielona według zastosowania.",
   "repoUrl": "https://github.com/miclow86/MyFavApps",
   "categories": [
-    { "id": "ai", "name": "AI", "icon": "🧠" },
-    { "id": "editors", "name": "Edytory tekstu i kodu", "icon": "📝" },
-    { "id": "productivity", "name": "Produktywność i organizacja", "icon": "📅" },
-    { "id": "files_network", "name": "Pliki, sieć i zdalny dostęp", "icon": "📡" },
-    { "id": "browsers", "name": "Przeglądarki i internet", "icon": "🌐" },
-    { "id": "media", "name": "Media i wideo", "icon": "🎬" },
-    { "id": "security", "name": "Bezpieczeństwo i hasła", "icon": "🔐" },
-    { "id": "system", "name": "Narzędzia systemowe i pakiety", "icon": "🛠️" }
+    {
+      "id": "ai",
+      "name": "AI",
+      "icon": "🧠"
+    },
+    {
+      "id": "editors",
+      "name": "Edytory tekstu i kodu",
+      "icon": "📝"
+    },
+    {
+      "id": "productivity",
+      "name": "Produktywność i organizacja",
+      "icon": "📅"
+    },
+    {
+      "id": "files_network",
+      "name": "Pliki, sieć i zdalny dostęp",
+      "icon": "📡"
+    },
+    {
+      "id": "browsers",
+      "name": "Przeglądarki i internet",
+      "icon": "🌐"
+    },
+    {
+      "id": "media",
+      "name": "Media i wideo",
+      "icon": "🎬"
+    },
+    {
+      "id": "security",
+      "name": "Bezpieczeństwo i hasła",
+      "icon": "🔐"
+    },
+    {
+      "id": "system",
+      "name": "Narzędzia systemowe i pakiety",
+      "icon": "🛠️"
+    }
   ],
   "apps": [
     {
@@ -18,8 +50,19 @@
       "url": "https://github.com/pingdotgg/t3code",
       "description": "Panel do zarządzania agentami kodującymi (np. Claude Code, Codex) z obsługą osobnych worktree Gita.",
       "category": "ai",
-      "platforms": ["macOS", "Windows", "Linux", "iOS", "Android", "Web"],
-      "tags": ["Darmowe", "Open Source"]
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "iOS",
+        "Android",
+        "Web"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ],
+      "top": true
     },
     {
       "name": "miodkuj",
@@ -27,7 +70,11 @@
       "description": "Skill AI do redagowania polskich tekstów. Usuwa chatowy styl, kalki i żargon bez zmiany sensu.",
       "category": "ai",
       "platforms": [],
-      "tags": ["Darmowe", "Open Source"]
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ],
+      "top": true
     },
     {
       "name": "humanizer",
@@ -35,143 +82,252 @@
       "description": "Skill AI do usuwania typowych nawyków modeli językowych, oparty na przewodniku Wikipedii \"Signs of AI writing\".",
       "category": "ai",
       "platforms": [],
-      "tags": ["Darmowe", "Open Source"]
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ],
+      "top": true
     },
     {
       "name": "Notepad++",
       "url": "https://notepad-plus-plus.org/",
       "description": "Lekki edytor tekstu i kodu z zakładkami, podświetlaniem składni i obsługą wyrażeń regularnych.",
       "category": "editors",
-      "platforms": ["Windows"],
-      "tags": ["Darmowe", "Open Source"]
+      "platforms": [
+        "Windows"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ],
+      "top": true
     },
     {
       "name": "NotepadNext",
       "url": "https://github.com/dail8859/NotepadNext",
       "description": "Wieloplatformowy edytor tekstu i kodu wzorowany na Notepad++, z zakładkami, podświetlaniem składni i obsługą wyrażeń regularnych.",
       "category": "editors",
-      "platforms": ["macOS", "Windows", "Linux"],
-      "tags": ["Darmowe", "Open Source"]
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ]
     },
     {
       "name": "Visual Studio Code",
       "url": "https://code.visualstudio.com/",
       "description": "Rozbudowany edytor kodu Microsoftu z wbudowanym terminalem, integracją z Gitem i ogromną bazą rozszerzeń.",
       "category": "editors",
-      "platforms": ["macOS", "Windows", "Linux", "Web"],
-      "tags": ["Darmowe"]
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Web"
+      ],
+      "tags": [
+        "Darmowe"
+      ]
     },
     {
       "name": "Itsycal",
       "url": "https://www.mowglii.com/itsycal/",
       "description": "Mały kalendarz w pasku menu macOS, zsynchronizowany z systemowym Kalendarzem.",
       "category": "productivity",
-      "platforms": ["macOS"],
-      "tags": ["Darmowe", "Open Source"]
+      "platforms": [
+        "macOS"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ],
+      "top": true
     },
     {
       "name": "Shottr",
       "url": "https://shottr.cc/",
       "description": "Szybkie narzędzie do zrzutów ekranu z przewijaniem, adnotacjami, zamazywaniem danych i OCR.",
       "category": "productivity",
-      "platforms": ["macOS"],
-      "tags": ["Freemium"]
+      "platforms": [
+        "macOS"
+      ],
+      "tags": [
+        "Freemium"
+      ],
+      "top": true
     },
     {
       "name": "LocalSend",
       "url": "https://localsend.org/",
       "description": "Przesyłanie plików i tekstu między urządzeniami w sieci lokalnej bez chmury i konta.",
       "category": "files_network",
-      "platforms": ["macOS", "Windows", "Linux", "iOS", "Android"],
-      "tags": ["Darmowe", "Open Source"]
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "iOS",
+        "Android"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ]
     },
     {
       "name": "OpenMTP",
       "url": "https://github.com/ganeshrvel/openmtp",
       "description": "Przesyłanie plików między macOS a telefonami z Androidem przez kabel USB.",
       "category": "files_network",
-      "platforms": ["macOS"],
-      "tags": ["Darmowe", "Open Source"]
+      "platforms": [
+        "macOS"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ]
     },
     {
       "name": "Windows App",
       "url": "https://learn.microsoft.com/en-us/windows-app/overview",
       "description": "Oficjalny klient Microsoftu do łączenia się ze zdalnym pulpitem Windows (następca Microsoft Remote Desktop).",
       "category": "files_network",
-      "platforms": ["macOS", "Windows", "iOS", "Android", "Web"],
-      "tags": ["Darmowe"]
+      "platforms": [
+        "macOS",
+        "Windows",
+        "iOS",
+        "Android",
+        "Web"
+      ],
+      "tags": [
+        "Darmowe"
+      ]
     },
     {
       "name": "FileZilla Client",
       "url": "https://filezilla-project.org/",
       "description": "Klient FTP, FTPS i SFTP do przesyłania plików na serwery i zarządzania połączeniami.",
       "category": "files_network",
-      "platforms": ["macOS", "Windows", "Linux"],
-      "tags": ["Darmowe", "Open Source"]
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ]
     },
     {
       "name": "Homebrew",
       "url": "https://brew.sh/",
       "description": "Menedżer pakietów do instalowania i aktualizacji programów z terminala.",
       "category": "system",
-      "platforms": ["macOS", "Linux"],
-      "tags": ["Darmowe", "Open Source"]
+      "platforms": [
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ],
+      "top": true
     },
     {
       "name": "CaskHub",
       "url": "https://github.com/alielsokary/CaskHub",
       "description": "Graficzna nakładka w stylu App Store na Homebrew Casks z obsługą Brewfile.",
       "category": "system",
-      "platforms": ["macOS"],
-      "tags": ["Darmowe", "Open Source"]
+      "platforms": [
+        "macOS"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ],
+      "top": true
     },
     {
       "name": "MonitorControl",
       "url": "https://monitorcontrol.app/",
       "description": "Sterowanie jasnością i głośnością zewnętrznych monitorów klawiszami klawiatury Mac.",
       "category": "system",
-      "platforms": ["macOS"],
-      "tags": ["Darmowe", "Open Source"]
+      "platforms": [
+        "macOS"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ]
     },
     {
       "name": "Hidden Bar",
       "url": "https://github.com/consolelabs/hidden",
       "description": "Ukrywanie i porządkowanie ikon w pasku menu macOS.",
       "category": "system",
-      "platforms": ["macOS"],
-      "tags": ["Darmowe", "Open Source"]
+      "platforms": [
+        "macOS"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ]
     },
     {
       "name": "LinearMouse",
       "url": "https://linearmouse.app/",
       "description": "Niezależne ustawienia kierunku przewijania, przyspieszenia i przycisków dla myszy oraz gładzika.",
       "category": "system",
-      "platforms": ["macOS"],
-      "tags": ["Darmowe", "Open Source"]
+      "platforms": [
+        "macOS"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ],
+      "top": true
     },
     {
       "name": "macUSB",
       "url": "https://www.macusb.app/",
       "description": "Tworzenie bootowalnych pendrive'ów z instalatorami systemów bezpośrednio z macOS.",
       "category": "system",
-      "platforms": ["macOS"],
-      "tags": ["Darmowe", "Open Source"]
+      "platforms": [
+        "macOS"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ]
     },
     {
       "name": "Stats",
       "url": "https://github.com/exelban/stats",
       "description": "Monitorowanie obciążenia CPU, RAM, dysku, sieci i baterii w pasku menu macOS.",
       "category": "system",
-      "platforms": ["macOS"],
-      "tags": ["Darmowe", "Open Source"]
+      "platforms": [
+        "macOS"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ],
+      "top": true
     },
     {
       "name": "Vorssaint",
       "url": "https://vorssaint.com/",
       "description": "Modułowy zestaw narzędzi i monitor systemu w pasku menu macOS (CPU, temperatury, mikser audio, okna).",
       "category": "system",
-      "platforms": ["macOS"],
-      "tags": ["Darmowe", "Open Source"],
+      "platforms": [
+        "macOS"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ],
       "status": "testing",
       "note": "Kandydat na zamiennik Stats"
     },
@@ -180,8 +336,13 @@
       "url": "https://github.com/jithin-sabu/purge-app",
       "description": "Lekkie narzędzie do czyszczenia pamięci podręcznej i zwalniania miejsca na dysku macOS.",
       "category": "system",
-      "platforms": ["macOS"],
-      "tags": ["Darmowe", "Open Source"],
+      "platforms": [
+        "macOS"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ],
       "status": "testing"
     },
     {
@@ -189,8 +350,13 @@
       "url": "https://github.com/momenbasel/PureMac",
       "description": "Czyszczenie pamięci podręcznej i dokładne odinstalowywanie aplikacji na macOS bez telemetrii.",
       "category": "system",
-      "platforms": ["macOS"],
-      "tags": ["Darmowe", "Open Source"],
+      "platforms": [
+        "macOS"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ],
       "status": "testing"
     },
     {
@@ -198,32 +364,51 @@
       "url": "https://github.com/tw93/Mole",
       "description": "Narzędzie terminalowe do czyszczenia systemu, odinstalowywania aplikacji, analizy dysku i podglądu obciążenia.",
       "category": "system",
-      "platforms": ["macOS", "Linux"],
-      "tags": ["Darmowe", "Open Source"]
+      "platforms": [
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ]
     },
     {
       "name": "WhatCable",
       "url": "https://www.whatcable.uk/",
       "description": "Aplikacja w pasku menu macOS odczytująca parametry podłączonych kabli USB-C (prędkość transferu, moc ładowania, standard USB/Thunderbolt).",
       "category": "system",
-      "platforms": ["macOS"],
-      "tags": ["Freemium"]
+      "platforms": [
+        "macOS"
+      ],
+      "tags": [
+        "Freemium"
+      ]
     },
     {
       "name": "Amphetamine",
       "url": "https://apps.apple.com/app/amphetamine/id937984704",
       "description": "Aplikacja w pasku menu macOS blokująca usypianie komputera i wygaszanie ekranu, z obsługą reguł i harmonogramów.",
       "category": "system",
-      "platforms": ["macOS"],
-      "tags": ["Darmowe"]
+      "platforms": [
+        "macOS"
+      ],
+      "tags": [
+        "Darmowe"
+      ]
     },
     {
       "name": "Search",
       "url": "https://searchbrowser.app/",
       "description": "Lekka, minimalistyczna przeglądarka oparta na WebKit z wbudowanym blokerem reklam, trybem czytania i synchronizacją przez iCloud.",
       "category": "browsers",
-      "platforms": ["macOS"],
-      "tags": ["Darmowe", "Open Source"],
+      "platforms": [
+        "macOS"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ],
       "status": "testing"
     },
     {
@@ -231,24 +416,43 @@
       "url": "https://keepassium.com/",
       "description": "Otwartoźródłowy klient KeePass (.kdbx) dla iOS i macOS ze wsparciem dla YubiKey, Face ID i synchronizacji przez własną chmurę.",
       "category": "security",
-      "platforms": ["macOS", "iOS"],
-      "tags": ["Freemium", "Open Source"]
+      "platforms": [
+        "macOS",
+        "iOS"
+      ],
+      "tags": [
+        "Freemium",
+        "Open Source"
+      ]
     },
     {
       "name": "KeePassXC",
       "url": "https://keepassxc.org/",
       "description": "Wieloplatformowy, otwartoźródłowy menedżer haseł offline (format .kdbx) ze wsparciem dla YubiKey i rozszerzeń przeglądarek.",
       "category": "security",
-      "platforms": ["macOS", "Windows", "Linux"],
-      "tags": ["Darmowe", "Open Source"]
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ],
+      "top": true
     },
     {
       "name": "PanicVault",
       "url": "https://www.panicvault.org/",
       "description": "Natywny menedżer haseł offline dla macOS i iOS oparty na otwartym formacie KeePass (.kdbx), z jednorazową płatnością bez subskrypcji.",
       "category": "security",
-      "platforms": ["macOS", "iOS"],
-      "tags": ["Płatne"],
+      "platforms": [
+        "macOS",
+        "iOS"
+      ],
+      "tags": [
+        "Płatne"
+      ],
       "status": "watching"
     },
     {
@@ -256,24 +460,45 @@
       "url": "https://obsproject.com/",
       "description": "Program do nagrywania ekranu i transmisji na żywo z obsługą scen, źródeł audio/wideo i wtyczek.",
       "category": "media",
-      "platforms": ["macOS", "Windows", "Linux"],
-      "tags": ["Darmowe", "Open Source"]
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ]
     },
     {
       "name": "VLC",
       "url": "https://www.videolan.org/vlc/",
       "description": "Uniwersalny odtwarzacz wideo i audio obsługujący niemal każdy format bez instalowania dodatkowych kodeków.",
       "category": "media",
-      "platforms": ["macOS", "Windows", "Linux", "iOS", "Android"],
-      "tags": ["Darmowe", "Open Source"]
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "iOS",
+        "Android"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ]
     },
     {
       "name": "IINA",
       "url": "https://iina.io/",
       "description": "Nowoczesny, natywny odtwarzacz wideo dla macOS oparty na silniku mpv, z obsługą gestów i trybu obraz w obrazie.",
       "category": "media",
-      "platforms": ["macOS"],
-      "tags": ["Darmowe", "Open Source"]
+      "platforms": [
+        "macOS"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ]
     }
   ]
 }
