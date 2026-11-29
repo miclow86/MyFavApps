@@ -732,6 +732,57 @@
       text-decoration: underline;
     }
 
+    /* Update toast */
+    .update-toast {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px 10px 14px;
+      border-radius: 11px;
+      border: 1px solid var(--accent-border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.82rem;
+      box-shadow: var(--shadow-md);
+    }
+
+    .update-toast[hidden] {
+      display: none;
+    }
+
+    .update-btn {
+      padding: 5px 10px;
+      border: none;
+      border-radius: 7px;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .update-btn:hover {
+      opacity: 0.9;
+    }
+
+    .update-close {
+      border: none;
+      background: none;
+      color: var(--text-subtle);
+      font-size: 0.9rem;
+      cursor: pointer;
+      padding: 2px 4px;
+      line-height: 1;
+    }
+
+    .update-close:hover {
+      color: var(--text);
+    }
+
     /* Responsive */
     @media (max-width: 860px) {
       .shell {
@@ -871,6 +922,12 @@
     <span>Licencja: <a href="https://github.com/miclow86/MyFavApps/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">CC0 1.0 Universal</a></span>
     <a href="https://github.com/miclow86/MyFavApps" target="_blank" rel="noopener noreferrer">github.com/miclow86/MyFavApps</a>
   </footer>
+
+  <div class="update-toast" id="update-toast" role="status" aria-live="polite" hidden>
+    <span>✨ Dostępna jest nowsza wersja strony</span>
+    <button class="update-btn" id="update-reload" type="button">Odśwież</button>
+    <button class="update-close" id="update-dismiss" type="button" aria-label="Zamknij">✕</button>
+  </div>
 
   <script>
     const PLATFORM_ICONS = {
@@ -1283,13 +1340,64 @@
       }).join('');
     }
 
+    let initialAppsRaw = '';
+    let initialHtmlStamp = '';
+    let lastUpdateCheck = 0;
+    let updateDismissed = false;
+
+    const updateToast = document.getElementById('update-toast');
+    document.getElementById('update-reload').addEventListener('click', () => {
+      window.location.reload();
+    });
+    document.getElementById('update-dismiss').addEventListener('click', () => {
+      updateDismissed = true;
+      updateToast.hidden = true;
+    });
+
+    async function fetchHtmlStamp() {
+      try {
+        const res = await fetch(window.location.pathname + '?v=' + Date.now(), {
+          method: 'HEAD',
+          cache: 'no-store'
+        });
+        if (!res.ok) return '';
+        return res.headers.get('etag') || res.headers.get('last-modified') || '';
+      } catch {
+        return '';
+      }
+    }
+
+    async function checkForUpdates() {
+      if (updateDismissed || !window.location.protocol.startsWith('http')) return;
+      const now = Date.now();
+      if (now - lastUpdateCheck < 15000) return;
+      lastUpdateCheck = now;
+
+      try {
+        const [appsRes, htmlStamp] = await Promise.all([
+          fetch('apps.json?v=' + now, { cache: 'no-store' }),
+          fetchHtmlStamp()
+        ]);
+        if (!appsRes.ok) return;
+        const latestAppsRaw = await appsRes.text();
+        const appsChanged = initialAppsRaw && latestAppsRaw !== initialAppsRaw;
+        const htmlChanged = initialHtmlStamp && htmlStamp && htmlStamp !== initialHtmlStamp;
+        if (appsChanged || htmlChanged) {
+          updateToast.hidden = false;
+        }
+      } catch {
+        // Ignore transient offline/network errors
+      }
+    }
+
     async function init() {
       readUrlState();
       applyView(state.view);
       try {
-        const res = await fetch('apps.json');
+        const res = await fetch('apps.json', { cache: 'no-cache' });
         if (!res.ok) throw new Error('HTTP ' + res.status);
-        data = await res.json();
+        initialAppsRaw = await res.text();
+        data = JSON.parse(initialAppsRaw);
         document.getElementById('site-title').textContent = data.title || 'MyFavApps';
         document.getElementById('site-intro').textContent = data.intro || '';
         document.getElementById('total-count').textContent = data.apps.length;
@@ -1298,6 +1406,16 @@
         }
         renderFilters();
         render();
+
+        if (window.location.protocol.startsWith('http')) {
+          initialHtmlStamp = await fetchHtmlStamp();
+          setInterval(() => {
+            if (!document.hidden) checkForUpdates();
+          }, 60000);
+          document.addEventListener('visibilitychange', () => {
+            if (!document.hidden) checkForUpdates();
+          });
+        }
       } catch (err) {
         document.getElementById('app-list').innerHTML = `
           <div class="empty">
