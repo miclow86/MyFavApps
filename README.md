@@ -3,7 +3,7 @@
 
 [![License: CC0-1.0](https://img.shields.io/badge/Licencja-CC0_1.0-lightgrey.svg?style=flat-square)](LICENSE)
 [![GitHub Pages](https://img.shields.io/badge/Strona-miclow86.github.io%2FMyFavApps-2563eb?style=flat-square)](https://miclow86.github.io/MyFavApps/)
-![Pozycje](https://img.shields.io/badge/Pozycje-32-blue?style=flat-square)
+![Pozycje](https://img.shields.io/badge/Pozycje-33-blue?style=flat-square)
 ![Platformy](https://img.shields.io/badge/Platformy-macOS_%7C_Windows_%7C_iOS_%7C_Android_%7C_Web-informational?style=flat-square)
 
 <!-- Miejsce na własny wstęp (edytuj pole "intro" w apps.json) -->
@@ -80,6 +80,7 @@
 - **KeePassium** <a href="https://keepassium.com/" title="Oficjalna strona"><img src="assets/icons/globe.svg" width="13" height="13" alt="WWW"></a> <a href="https://github.com/keepassium/KeePassium" title="Repozytorium GitHub"><img src="assets/icons/github.svg" width="13" height="13" alt="GitHub"></a> <sub>Otwartoźródłowy klient KeePass (.kdbx) dla iOS i macOS ze wsparciem dla YubiKey, Face ID i synchronizacji przez własną chmurę. `🍎 macOS` `📱 iOS` `💎 Freemium` `🔓 Open Source`</sub>
 - **KeePassXC** <a href="https://keepassxc.org/" title="Oficjalna strona"><img src="assets/icons/globe.svg" width="13" height="13" alt="WWW"></a> <a href="https://github.com/keepassxreboot/keepassxc" title="Repozytorium GitHub"><img src="assets/icons/github.svg" width="13" height="13" alt="GitHub"></a> <sub>Wieloplatformowy, otwartoźródłowy menedżer haseł offline (format .kdbx) ze wsparciem dla YubiKey i rozszerzeń przeglądarek. `⭐ Top` `🍎 macOS` `🪟 Windows` `🐧 Linux` `🆓 Darmowe` `🔓 Open Source`</sub>
 - **PanicVault** <a href="https://www.panicvault.org/" title="Oficjalna strona"><img src="assets/icons/globe.svg" width="13" height="13" alt="WWW"></a> <sub>Natywny menedżer haseł offline dla macOS i iOS oparty na otwartym formacie KeePass (.kdbx), z jednorazową płatnością bez subskrypcji. `👀 Obserwacja` `🍎 macOS` `📱 iOS` `💳 Płatne`</sub>
+- **LuLu** <a href="https://objective-see.org/products/lulu.html" title="Oficjalna strona"><img src="assets/icons/globe.svg" width="13" height="13" alt="WWW"></a> <a href="https://github.com/objective-see/LuLu" title="Repozytorium GitHub"><img src="assets/icons/github.svg" width="13" height="13" alt="GitHub"></a> <sub>Otwartoźródłowa zapora sieciowa dla macOS kontrolująca połączenia wychodzące i ostrzegająca przed nieznanym ruchem aplikacji. `🧪 W testach` `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
 
 ## 🛠️ Narzędzia systemowe i pakiety
 

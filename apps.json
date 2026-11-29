@@ -479,6 +479,21 @@
       "status": "watching"
     },
     {
+      "name": "LuLu",
+      "url": "https://objective-see.org/products/lulu.html",
+      "github": "https://github.com/objective-see/LuLu",
+      "description": "Otwartoźródłowa zapora sieciowa dla macOS kontrolująca połączenia wychodzące i ostrzegająca przed nieznanym ruchem aplikacji.",
+      "category": "security",
+      "platforms": [
+        "macOS"
+      ],
+      "tags": [
+        "Darmowe",
+        "Open Source"
+      ],
+      "status": "testing"
+    },
+    {
       "name": "OBS Studio",
       "url": "https://obsproject.com/",
       "github": "https://github.com/obsproject/obs-studio",
