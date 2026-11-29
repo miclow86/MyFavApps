@@ -42,102 +42,50 @@
 
 ## 🧠 AI
 
-- **[T3 Code](https://github.com/pingdotgg/t3code)**<br>
-  <sub>Panel do zarządzania agentami kodującymi (np. Claude Code, Codex) z obsługą osobnych worktree Gita.</sub><br>
-  <sub>`🍎 macOS` `🪟 Windows` `🐧 Linux` `📱 iOS` `🤖 Android` `🌐 Web` `🆓 Darmowe` `🔓 Open Source`</sub>
-- **[miodkuj](https://github.com/bartekpucek/miodkuj)**<br>
-  <sub>Skill AI do redagowania polskich tekstów. Usuwa chatowy styl, kalki i żargon bez zmiany sensu.</sub><br>
-  <sub>`🆓 Darmowe` `🔓 Open Source`</sub>
-- **[humanizer](https://github.com/blader/humanizer)**<br>
-  <sub>Skill AI do usuwania typowych nawyków modeli językowych, oparty na przewodniku Wikipedii "Signs of AI writing".</sub><br>
-  <sub>`🆓 Darmowe` `🔓 Open Source`</sub>
+- **[T3 Code](https://github.com/pingdotgg/t3code)** <sub>Panel do zarządzania agentami kodującymi (np. Claude Code, Codex) z obsługą osobnych worktree Gita. `🍎 macOS` `🪟 Windows` `🐧 Linux` `📱 iOS` `🤖 Android` `🌐 Web` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[miodkuj](https://github.com/bartekpucek/miodkuj)** <sub>Skill AI do redagowania polskich tekstów. Usuwa chatowy styl, kalki i żargon bez zmiany sensu. `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[humanizer](https://github.com/blader/humanizer)** <sub>Skill AI do usuwania typowych nawyków modeli językowych, oparty na przewodniku Wikipedii "Signs of AI writing". `🆓 Darmowe` `🔓 Open Source`</sub>
 
 ## 📝 Edytory tekstu i kodu
 
-- **[Notepad++](https://notepad-plus-plus.org/)**<br>
-  <sub>Lekki edytor tekstu i kodu z zakładkami, podświetlaniem składni i obsługą wyrażeń regularnych.</sub><br>
-  <sub>`🪟 Windows` `🆓 Darmowe` `🔓 Open Source`</sub>
-- **[NotepadNext](https://github.com/dail8859/NotepadNext)**<br>
-  <sub>Wieloplatformowy edytor tekstu i kodu wzorowany na Notepad++, z zakładkami, podświetlaniem składni i obsługą wyrażeń regularnych.</sub><br>
-  <sub>`🍎 macOS` `🪟 Windows` `🐧 Linux` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[Notepad++](https://notepad-plus-plus.org/)** <sub>Lekki edytor tekstu i kodu z zakładkami, podświetlaniem składni i obsługą wyrażeń regularnych. `🪟 Windows` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[NotepadNext](https://github.com/dail8859/NotepadNext)** <sub>Wieloplatformowy edytor tekstu i kodu wzorowany na Notepad++, z zakładkami, podświetlaniem składni i obsługą wyrażeń regularnych. `🍎 macOS` `🪟 Windows` `🐧 Linux` `🆓 Darmowe` `🔓 Open Source`</sub>
 
 ## 📅 Produktywność i organizacja
 
-- **[Itsycal](https://www.mowglii.com/itsycal/)**<br>
-  <sub>Mały kalendarz w pasku menu macOS, zsynchronizowany z systemowym Kalendarzem.</sub><br>
-  <sub>`🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
-- **[Shottr](https://shottr.cc/)**<br>
-  <sub>Szybkie narzędzie do zrzutów ekranu z przewijaniem, adnotacjami, zamazywaniem danych i OCR.</sub><br>
-  <sub>`🍎 macOS` `💎 Freemium`</sub>
+- **[Itsycal](https://www.mowglii.com/itsycal/)** <sub>Mały kalendarz w pasku menu macOS, zsynchronizowany z systemowym Kalendarzem. `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[Shottr](https://shottr.cc/)** <sub>Szybkie narzędzie do zrzutów ekranu z przewijaniem, adnotacjami, zamazywaniem danych i OCR. `🍎 macOS` `💎 Freemium`</sub>
 
 ## 📡 Pliki, sieć i zdalny dostęp
 
-- **[LocalSend](https://localsend.org/)**<br>
-  <sub>Przesyłanie plików i tekstu między urządzeniami w sieci lokalnej bez chmury i konta.</sub><br>
-  <sub>`🍎 macOS` `🪟 Windows` `🐧 Linux` `📱 iOS` `🤖 Android` `🆓 Darmowe` `🔓 Open Source`</sub>
-- **[OpenMTP](https://github.com/ganeshrvel/openmtp)**<br>
-  <sub>Przesyłanie plików między macOS a telefonami z Androidem przez kabel USB.</sub><br>
-  <sub>`🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
-- **[Windows App](https://learn.microsoft.com/en-us/windows-app/overview)**<br>
-  <sub>Oficjalny klient Microsoftu do łączenia się ze zdalnym pulpitem Windows (następca Microsoft Remote Desktop).</sub><br>
-  <sub>`🍎 macOS` `🪟 Windows` `📱 iOS` `🤖 Android` `🌐 Web` `🆓 Darmowe`</sub>
+- **[LocalSend](https://localsend.org/)** <sub>Przesyłanie plików i tekstu między urządzeniami w sieci lokalnej bez chmury i konta. `🍎 macOS` `🪟 Windows` `🐧 Linux` `📱 iOS` `🤖 Android` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[OpenMTP](https://github.com/ganeshrvel/openmtp)** <sub>Przesyłanie plików między macOS a telefonami z Androidem przez kabel USB. `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[Windows App](https://learn.microsoft.com/en-us/windows-app/overview)** <sub>Oficjalny klient Microsoftu do łączenia się ze zdalnym pulpitem Windows (następca Microsoft Remote Desktop). `🍎 macOS` `🪟 Windows` `📱 iOS` `🤖 Android` `🌐 Web` `🆓 Darmowe`</sub>
 
 ## 🌐 Przeglądarki i internet
 
-- **[Search](https://searchbrowser.app/)**<br>
-  <sub>Lekka, minimalistyczna przeglądarka oparta na WebKit z wbudowanym blokerem reklam, trybem czytania i synchronizacją przez iCloud.</sub><br>
-  <sub>`🧪 W testach` `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[Search](https://searchbrowser.app/)** <sub>Lekka, minimalistyczna przeglądarka oparta na WebKit z wbudowanym blokerem reklam, trybem czytania i synchronizacją przez iCloud. `🧪 W testach` `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
 
 ## 🔐 Bezpieczeństwo i hasła
 
-- **[KeePassium](https://keepassium.com/)**<br>
-  <sub>Otwartoźródłowy klient KeePass (.kdbx) dla iOS i macOS ze wsparciem dla YubiKey, Face ID i synchronizacji przez własną chmurę.</sub><br>
-  <sub>`🍎 macOS` `📱 iOS` `💎 Freemium` `🔓 Open Source`</sub>
-- **[PanicVault](https://www.panicvault.org/)**<br>
-  <sub>Natywny menedżer haseł offline dla macOS i iOS oparty na otwartym formacie KeePass (.kdbx), z jednorazową płatnością bez subskrypcji.</sub><br>
-  <sub>`👀 Obserwacja` `🍎 macOS` `📱 iOS` `💳 Płatne`</sub>
+- **[KeePassium](https://keepassium.com/)** <sub>Otwartoźródłowy klient KeePass (.kdbx) dla iOS i macOS ze wsparciem dla YubiKey, Face ID i synchronizacji przez własną chmurę. `🍎 macOS` `📱 iOS` `💎 Freemium` `🔓 Open Source`</sub>
+- **[PanicVault](https://www.panicvault.org/)** <sub>Natywny menedżer haseł offline dla macOS i iOS oparty na otwartym formacie KeePass (.kdbx), z jednorazową płatnością bez subskrypcji. `👀 Obserwacja` `🍎 macOS` `📱 iOS` `💳 Płatne`</sub>
 
 ## 🛠️ Narzędzia systemowe i pakiety
 
-- **[Homebrew](https://brew.sh/)**<br>
-  <sub>Menedżer pakietów do instalowania i aktualizacji programów z terminala.</sub><br>
-  <sub>`🍎 macOS` `🐧 Linux` `🆓 Darmowe` `🔓 Open Source`</sub>
-- **[CaskHub](https://github.com/alielsokary/CaskHub)**<br>
-  <sub>Graficzna nakładka w stylu App Store na Homebrew Casks z obsługą Brewfile.</sub><br>
-  <sub>`🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
-- **[MonitorControl](https://monitorcontrol.app/)**<br>
-  <sub>Sterowanie jasnością i głośnością zewnętrznych monitorów klawiszami klawiatury Mac.</sub><br>
-  <sub>`🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
-- **[Hidden Bar](https://github.com/consolelabs/hidden)**<br>
-  <sub>Ukrywanie i porządkowanie ikon w pasku menu macOS.</sub><br>
-  <sub>`🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
-- **[LinearMouse](https://linearmouse.app/)**<br>
-  <sub>Niezależne ustawienia kierunku przewijania, przyspieszenia i przycisków dla myszy oraz gładzika.</sub><br>
-  <sub>`🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
-- **[macUSB](https://www.macusb.app/)**<br>
-  <sub>Tworzenie bootowalnych pendrive'ów z instalatorami systemów bezpośrednio z macOS.</sub><br>
-  <sub>`🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
-- **[Stats](https://github.com/exelban/stats)**<br>
-  <sub>Monitorowanie obciążenia CPU, RAM, dysku, sieci i baterii w pasku menu macOS.</sub><br>
-  <sub>`🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
-- **[Vorssaint](https://vorssaint.com/)**<br>
-  <sub>Modułowy zestaw narzędzi i monitor systemu w pasku menu macOS (CPU, temperatury, mikser audio, okna). *(Kandydat na zamiennik Stats)*</sub><br>
-  <sub>`🧪 W testach` `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
-- **[Purge](https://github.com/jithin-sabu/purge-app)**<br>
-  <sub>Lekkie narzędzie do czyszczenia pamięci podręcznej i zwalniania miejsca na dysku macOS.</sub><br>
-  <sub>`🧪 W testach` `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
-- **[PureMac](https://github.com/momenbasel/PureMac)**<br>
-  <sub>Czyszczenie pamięci podręcznej i dokładne odinstalowywanie aplikacji na macOS bez telemetrii.</sub><br>
-  <sub>`🧪 W testach` `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
-- **[Mole CLI](https://github.com/tw93/Mole)**<br>
-  <sub>Narzędzie terminalowe do czyszczenia systemu, odinstalowywania aplikacji, analizy dysku i podglądu obciążenia.</sub><br>
-  <sub>`🍎 macOS` `🐧 Linux` `🆓 Darmowe` `🔓 Open Source`</sub>
-- **[WhatCable](https://www.whatcable.uk/)**<br>
-  <sub>Aplikacja w pasku menu macOS odczytująca parametry podłączonych kabli USB-C (prędkość transferu, moc ładowania, standard USB/Thunderbolt).</sub><br>
-  <sub>`🍎 macOS` `💎 Freemium`</sub>
-- **[Amphetamine](https://apps.apple.com/app/amphetamine/id937984704)**<br>
-  <sub>Aplikacja w pasku menu macOS blokująca usypianie komputera i wygaszanie ekranu, z obsługą reguł i harmonogramów.</sub><br>
-  <sub>`🍎 macOS` `🆓 Darmowe`</sub>
+- **[Homebrew](https://brew.sh/)** <sub>Menedżer pakietów do instalowania i aktualizacji programów z terminala. `🍎 macOS` `🐧 Linux` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[CaskHub](https://github.com/alielsokary/CaskHub)** <sub>Graficzna nakładka w stylu App Store na Homebrew Casks z obsługą Brewfile. `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[MonitorControl](https://monitorcontrol.app/)** <sub>Sterowanie jasnością i głośnością zewnętrznych monitorów klawiszami klawiatury Mac. `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[Hidden Bar](https://github.com/consolelabs/hidden)** <sub>Ukrywanie i porządkowanie ikon w pasku menu macOS. `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[LinearMouse](https://linearmouse.app/)** <sub>Niezależne ustawienia kierunku przewijania, przyspieszenia i przycisków dla myszy oraz gładzika. `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[macUSB](https://www.macusb.app/)** <sub>Tworzenie bootowalnych pendrive'ów z instalatorami systemów bezpośrednio z macOS. `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[Stats](https://github.com/exelban/stats)** <sub>Monitorowanie obciążenia CPU, RAM, dysku, sieci i baterii w pasku menu macOS. `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[Vorssaint](https://vorssaint.com/)** <sub>Modułowy zestaw narzędzi i monitor systemu w pasku menu macOS (CPU, temperatury, mikser audio, okna). *(Kandydat na zamiennik Stats)* `🧪 W testach` `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[Purge](https://github.com/jithin-sabu/purge-app)** <sub>Lekkie narzędzie do czyszczenia pamięci podręcznej i zwalniania miejsca na dysku macOS. `🧪 W testach` `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[PureMac](https://github.com/momenbasel/PureMac)** <sub>Czyszczenie pamięci podręcznej i dokładne odinstalowywanie aplikacji na macOS bez telemetrii. `🧪 W testach` `🍎 macOS` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[Mole CLI](https://github.com/tw93/Mole)** <sub>Narzędzie terminalowe do czyszczenia systemu, odinstalowywania aplikacji, analizy dysku i podglądu obciążenia. `🍎 macOS` `🐧 Linux` `🆓 Darmowe` `🔓 Open Source`</sub>
+- **[WhatCable](https://www.whatcable.uk/)** <sub>Aplikacja w pasku menu macOS odczytująca parametry podłączonych kabli USB-C (prędkość transferu, moc ładowania, standard USB/Thunderbolt). `🍎 macOS` `💎 Freemium`</sub>
+- **[Amphetamine](https://apps.apple.com/app/amphetamine/id937984704)** <sub>Aplikacja w pasku menu macOS blokująca usypianie komputera i wygaszanie ekranu, z obsługą reguł i harmonogramów. `🍎 macOS` `🆓 Darmowe`</sub>
 
 ---
 

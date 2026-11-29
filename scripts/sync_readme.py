@@ -58,12 +58,15 @@ def format_app(app: dict) -> str:
         ico = TAG_ICONS.get(t, "")
         chips.append(f"`{ico} {t}`" if ico else f"`{t}`")
 
-    lines = [f"{title_line}<br>"]
+    details = []
     if desc_line:
-        lines.append(f"  <sub>{desc_line}</sub><br>")
+        details.append(desc_line)
     if chips:
-        lines.append(f"  <sub>{' '.join(chips)}</sub>")
-    return "\n".join(lines)
+        details.append(" ".join(chips))
+
+    if details:
+        return f"{title_line} <sub>{' '.join(details)}</sub>"
+    return title_line
 
 
 def build_readme(data: dict) -> str:
