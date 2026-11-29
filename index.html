@@ -1170,7 +1170,8 @@
     function faviconHtml(app) {
       const domain = getDomain(app.url);
       const initial = escapeHtml(app.name.charAt(0).toUpperCase());
-      const faviconUrl = domain ? `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=64` : '';
+      const useFavicon = domain && domain !== 'github.com';
+      const faviconUrl = useFavicon ? `https://www.google.com/s2/favicons?domain=${encodeURIComponent(domain)}&sz=64` : '';
       return `<div class="favicon">${
         faviconUrl
           ? `<img src="${faviconUrl}" alt="" loading="lazy" onerror="this.remove(); this.parentElement.textContent='${initial}';">`
