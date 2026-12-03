@@ -540,6 +540,18 @@
         "Darmowe",
         "Open Source"
       ]
+    },
+    {
+      "name": "OrbStack",
+      "url": "https://orbstack.dev/",
+      "description": "Lekka i szybka alternatywa dla Docker Desktop na macOS do uruchamiania kontenerów Docker, Kubernetes i maszyn wirtualnych Linux.",
+      "category": "system",
+      "platforms": [
+        "macOS"
+      ],
+      "tags": [
+        "Freemium"
+      ]
     }
   ]
 }

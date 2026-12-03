@@ -3,7 +3,7 @@
 
 [![License: CC0-1.0](https://img.shields.io/badge/Licencja-CC0_1.0-lightgrey.svg?style=flat-square)](LICENSE)
 [![GitHub Pages](https://img.shields.io/badge/Strona-miclow86.github.io%2FMyFavApps-2563eb?style=flat-square)](https://miclow86.github.io/MyFavApps/)
-![Pozycje](https://img.shields.io/badge/Pozycje-33-blue?style=flat-square)
+![Pozycje](https://img.shields.io/badge/Pozycje-34-blue?style=flat-square)
 ![Platformy](https://img.shields.io/badge/Platformy-macOS_%7C_Windows_%7C_iOS_%7C_Android_%7C_Web-informational?style=flat-square)
 
 <!-- Miejsce na własny wstęp (edytuj pole "intro" w apps.json) -->
@@ -97,6 +97,7 @@
 - **Mole CLI** <a href="https://github.com/tw93/Mole" title="Repozytorium GitHub"><img src="assets/icons/github.svg" width="13" height="13" alt="GitHub"></a> <sub>Narzędzie terminalowe do czyszczenia systemu, odinstalowywania aplikacji, analizy dysku i podglądu obciążenia. `🍎 macOS` `🐧 Linux` `🆓 Darmowe` `🔓 Open Source`</sub>
 - **WhatCable** <a href="https://www.whatcable.uk/" title="Oficjalna strona"><img src="assets/icons/globe.svg" width="13" height="13" alt="WWW"></a> <sub>Aplikacja w pasku menu macOS odczytująca parametry podłączonych kabli USB-C (prędkość transferu, moc ładowania, standard USB/Thunderbolt). `🍎 macOS` `💎 Freemium`</sub>
 - **Amphetamine** <a href="https://apps.apple.com/app/amphetamine/id937984704" title="Oficjalna strona"><img src="assets/icons/globe.svg" width="13" height="13" alt="WWW"></a> <sub>Aplikacja w pasku menu macOS blokująca usypianie komputera i wygaszanie ekranu, z obsługą reguł i harmonogramów. `🍎 macOS` `🆓 Darmowe`</sub>
+- **OrbStack** <a href="https://orbstack.dev/" title="Oficjalna strona"><img src="assets/icons/globe.svg" width="13" height="13" alt="WWW"></a> <sub>Lekka i szybka alternatywa dla Docker Desktop na macOS do uruchamiania kontenerów Docker, Kubernetes i maszyn wirtualnych Linux. `🍎 macOS` `💎 Freemium`</sub>
 
 ---
 
